@@ -314,7 +314,7 @@ function turnsAt(t) { return Math.floor(t / SECONDS); }
 const clamp = x => Math.max(0, Math.min(1, x));
 const easeOut = x => 1 - Math.pow(1 - x, 3);
 
-const TICKER = ["<b>20% OFF</b> Purple Octane · Mon–Thu", "<b>15% OFF</b> Cap Junky · Sunset Tea · Gummibears · Froot by the Foot", "<b>40% OFF</b> Fog Dog 3-pack prerolls", "<b>15% OFF</b> Float prepacked chillums", "<b>20% OFF</b> Lumi, Nothing But Canna & North hemp edibles · Mon–Thu", "<b>25% OFF</b> any 4+ THC drinks, mix & match · Mon–Thu", "<b>20% OFF</b> Cycling Frog · Mon–Thu", "<b>20% OFF</b> all GRAV products", "<b>50% OFF</b> short-dated Wyld Huckleberry & Marionberry gummies · while they last", "<b>50% OFF</b> select THC drinks · while they last"];
+const TICKER = ["<b>20% OFF</b> Purple Octane", "<b>15% OFF</b> Cap Junky · Sunset Tea · Gummibears · Froot by the Foot", "<b>40% OFF</b> Fog Dog 3-pack prerolls", "<b>15% OFF</b> Float prepacked chillums", "<b>20% OFF</b> Lumi, Nothing But Canna & North hemp edibles", "<b>25% OFF</b> any 4+ THC drinks, mix & match", "<b>20% OFF</b> Cycling Frog", "<b>20% OFF</b> all GRAV products", "<b>50% OFF</b> short-dated Wyld Huckleberry & Marionberry gummies · while they last", "<b>50% OFF</b> select THC drinks · while they last"];
 const track = document.getElementById("track");
 function setTicker(list) { track.innerHTML = [...list, ...list, ...list, ...list].map(x => `<span class="it">${x}</span><i class="sep"></i>`).join(""); }
 setTicker(TICKER);
