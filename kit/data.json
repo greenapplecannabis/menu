@@ -370,24 +370,6 @@
    ]
   },
   {
-   "n": "Cap Junky",
-   "b": "Float Cannabis",
-   "t": "Hybrid",
-   "thc": 27.2,
-   "fl": "Gas \u2022 Sour Fruit \u2022 Mint",
-   "ef": "Euphoric \u2022 Cerebral \u2022 Relaxed",
-   "img": "img/prerolls-lemon-fresh-1g-preroll.jpg",
-   "chip": "1G PREROLL",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "1g",
-     "p": 1500,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Fog Dog",
    "b": "Northpark Cannabis Co.",
    "t": "Indica",
@@ -919,6 +901,6 @@
   "<b>50% OFF</b> short-dated Wyld Huckleberry & Marionberry gummies \u00b7 while they last",
   "<b>50% OFF</b> select THC drinks \u00b7 while they last"
  ],
- "theme": "",
+ "theme": "holiday",
  "bezel": 30
 }
