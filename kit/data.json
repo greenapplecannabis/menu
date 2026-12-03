@@ -63,12 +63,12 @@
    "ef": "Relaxed \u2022 Calm \u2022 Sleepy",
    "img": "img/flower-fog-dog.jpg",
    "chip": null,
-   "badge": null,
+   "badge": "15% OFF",
    "sizes": [
     {
      "l": "3.5g",
      "p": 4100,
-     "s": null
+     "s": 3485
     }
    ]
   },
@@ -891,7 +891,7 @@
  ],
  "ticker": [
   "<b>20% OFF</b> Purple Octane",
-  "<b>15% OFF</b> Cap Junky \u00b7 Sunset Tea \u00b7 Gummibears \u00b7 Froot by the Foot",
+  "<b>15% OFF</b> Cap Junky \u00b7 Sunset Tea \u00b7 Gummibears \u00b7 Froot by the Foot \u00b7 Fog Dog 3.5g",
   "<b>40% OFF</b> Fog Dog 3-pack prerolls",
   "<b>15% OFF</b> Float prepacked chillums",
   "<b>20% OFF</b> Lumi, Nothing But Canna & North hemp edibles",
