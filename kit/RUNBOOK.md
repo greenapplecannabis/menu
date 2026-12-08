@@ -48,6 +48,11 @@ Rules, in order:
 1. **Sold out** (no For Sale stock) → remove that size; remove the item when no sizes are left.
 2. **Price** → `p` = Flowhub price. If an active deal covers the product, `s` = discounted price
    (round to whole cents) and `badge` = "NN% OFF"; otherwise `s` = null and `badge` = null.
+   **Batch-only deals** (criteria limited to specific Reg IDs / batches, e.g. "35% OFF Purple Octane 3.5g –
+   Best buy date: 12/8/2026"): such a deal counts only while one of its batches still has For Sale stock
+   (q>0). While it counts, it sets that size's price and the badge names the size (e.g. "35% OFF 3.5G").
+   Once its batches are sold out, ignore it and fall back to any product-wide deal for that size (e.g.
+   back to 20% OFF Purple Octane), as if the batch-only deal had ended.
 3. **New in-stock product** not on the menu → add it. Type (`t`) from Flowhub Strain Species (the `type`
    that `agg` gives); only when that is blank, from the description, else a web search. Taste/feel from
    the Flowhub description, else a quick web search of the strain, best effort, 3 words each. Image: reuse an existing
@@ -60,7 +65,8 @@ Rules, in order:
    Species is blank, leave the existing `t` alone.
 6. Skip samples, display units, $0 items, accessories, and non-cannabis products.
 7. **Ticker** (`ticker` array, HTML allowed: `<b>NN% OFF</b> what`) → one line per active
-   customer-facing deal, short and plain, like the existing lines. Remove lines for ended deals.
+   customer-facing deal, short and plain, like the existing lines. Remove lines for ended deals, including
+   batch-only deals whose batches are sold out (rule 2).
 Change nothing else (layout, titles, wording of untouched items).
 Report any type corrections in the summary (item: old → new). Keep the `theme` value exactly as it is
 (e.g. "green-wednesday" or ""); only the owner switches themes. Likewise keep `bezel` (the gap between TVs) as is.
