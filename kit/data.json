@@ -194,12 +194,12 @@
    "ef": "Euphoric \u2022 Relaxed \u2022 Sleepy",
    "img": "img/flower-purple-octane.jpg",
    "chip": null,
-   "badge": "20% OFF",
+   "badge": "35% OFF 3.5G",
    "sizes": [
     {
      "l": "3.5g",
      "p": 5500,
-     "s": 4400
+     "s": 3575
     },
     {
      "l": "7g",
@@ -327,24 +327,6 @@
     {
      "l": "3.5g",
      "p": 4100,
-     "s": null
-    }
-   ]
-  },
-  {
-   "n": "Zesty Parm",
-   "b": "Minny Grown",
-   "t": "Sativa",
-   "thc": 20.6,
-   "fl": "Citrus Zest \u2022 Cheese \u2022 Spice",
-   "ef": "Euphoric \u2022 Focused \u2022 Relaxed",
-   "img": "img/flower-zesty-parm.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "3.5g",
-     "p": 5600,
      "s": null
     }
    ]
@@ -891,6 +873,7 @@
  ],
  "ticker": [
   "<b>20% OFF</b> Purple Octane",
+  "<b>35% OFF</b> Purple Octane 3.5g \u00b7 best buy 12/8",
   "<b>15% OFF</b> Sunset Tea \u00b7 Gummibears \u00b7 Froot by the Foot \u00b7 Fog Dog 3.5g",
   "<b>40% OFF</b> Fog Dog 3-pack prerolls",
   "<b>15% OFF</b> Float prepacked chillums",
