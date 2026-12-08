@@ -776,6 +776,25 @@
    ]
   },
   {
+   "n": "Black Tea Lemonade",
+   "b": "NoCoast",
+   "t": "",
+   "thc": null,
+   "dose": "100mg \u00b7 10mg each",
+   "fl": "Black Tea \u2022 Lemonade",
+   "ef": "",
+   "img": "img/placeholder.jpg",
+   "chip": "ROSIN",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "10 ct",
+     "p": 3300,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Boundary Waters Bluebeary",
    "b": "Minny Grown",
    "t": "Hybrid",
@@ -790,6 +809,25 @@
     {
      "l": "20 ct",
      "p": 5600,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Cherry Limeade",
+   "b": "NoCoast",
+   "t": "",
+   "thc": null,
+   "dose": "100mg \u00b7 10mg each",
+   "fl": "Cherry \u2022 Lime",
+   "ef": "",
+   "img": "img/placeholder.jpg",
+   "chip": "ROSIN",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "10 ct",
+     "p": 3300,
      "s": null
     }
    ]
@@ -833,6 +871,44 @@
    ]
   },
   {
+   "n": "Peaches and Cream",
+   "b": "NoCoast",
+   "t": "",
+   "thc": null,
+   "dose": "100mg \u00b7 10mg each",
+   "fl": "Peach \u2022 Cream",
+   "ef": "",
+   "img": "img/placeholder.jpg",
+   "chip": "ROSIN",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "10 ct",
+     "p": 3300,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Pineapple Mango",
+   "b": "NoCoast",
+   "t": "",
+   "thc": null,
+   "dose": "100mg \u00b7 10mg each",
+   "fl": "Pineapple \u2022 Mango",
+   "ef": "",
+   "img": "img/placeholder.jpg",
+   "chip": "ROSIN",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "10 ct",
+     "p": 3300,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Sky High Watermelon",
    "b": "Minny Grown",
    "t": "Hybrid",
@@ -847,6 +923,25 @@
     {
      "l": "20 ct",
      "p": 5600,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Spiced Cran-Apple",
+   "b": "NoCoast",
+   "t": "",
+   "thc": null,
+   "dose": "100mg \u00b7 10mg each",
+   "fl": "Cranberry \u2022 Apple \u2022 Spice",
+   "ef": "",
+   "img": "img/placeholder.jpg",
+   "chip": "ROSIN \u00b7 LIMITED",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "10 ct",
+     "p": 3300,
      "s": null
     }
    ]
