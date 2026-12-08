@@ -20,24 +20,6 @@
   },
   {
    "n": "Cap Junky",
-   "b": "Redwood County Weed Management",
-   "t": "Hybrid",
-   "thc": 18.8,
-   "fl": "Mint \u2022 Gas \u2022 Pine",
-   "ef": "Relaxed \u2022 Calm \u2022 Heavy",
-   "img": "img/flower-cap-junky.jpg",
-   "chip": null,
-   "badge": "15% OFF",
-   "sizes": [
-    {
-     "l": "3.5g",
-     "p": 5200,
-     "s": 4420
-    }
-   ]
-  },
-  {
-   "n": "Cap Junky",
    "b": "Campfire Cannabis",
    "t": "Hybrid",
    "thc": 24.84,
@@ -909,7 +891,7 @@
  ],
  "ticker": [
   "<b>20% OFF</b> Purple Octane",
-  "<b>15% OFF</b> Cap Junky \u00b7 Sunset Tea \u00b7 Gummibears \u00b7 Froot by the Foot \u00b7 Fog Dog 3.5g",
+  "<b>15% OFF</b> Sunset Tea \u00b7 Gummibears \u00b7 Froot by the Foot \u00b7 Fog Dog 3.5g",
   "<b>40% OFF</b> Fog Dog 3-pack prerolls",
   "<b>15% OFF</b> Float prepacked chillums",
   "<b>20% OFF</b> Lumi, Nothing But Canna & North hemp edibles",
