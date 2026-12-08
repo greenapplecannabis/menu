@@ -783,7 +783,7 @@
    "dose": "100mg \u00b7 10mg each",
    "fl": "Black Tea \u2022 Lemonade",
    "ef": "",
-   "img": "img/placeholder.jpg",
+   "img": "img/edibles-nocoast-black-tea-lemonade.jpg",
    "chip": "ROSIN",
    "badge": null,
    "sizes": [
@@ -821,7 +821,7 @@
    "dose": "100mg \u00b7 10mg each",
    "fl": "Cherry \u2022 Lime",
    "ef": "",
-   "img": "img/placeholder.jpg",
+   "img": "img/edibles-nocoast-cherry-limeade.jpg",
    "chip": "ROSIN",
    "badge": null,
    "sizes": [
@@ -878,7 +878,7 @@
    "dose": "100mg \u00b7 10mg each",
    "fl": "Peach \u2022 Cream",
    "ef": "",
-   "img": "img/placeholder.jpg",
+   "img": "img/edibles-nocoast-peaches-and-cream.jpg",
    "chip": "ROSIN",
    "badge": null,
    "sizes": [
@@ -897,7 +897,7 @@
    "dose": "100mg \u00b7 10mg each",
    "fl": "Pineapple \u2022 Mango",
    "ef": "",
-   "img": "img/placeholder.jpg",
+   "img": "img/edibles-nocoast-pineapple-mango.jpg",
    "chip": "ROSIN",
    "badge": null,
    "sizes": [
@@ -935,7 +935,7 @@
    "dose": "100mg \u00b7 10mg each",
    "fl": "Cranberry \u2022 Apple \u2022 Spice",
    "ef": "",
-   "img": "img/placeholder.jpg",
+   "img": "img/edibles-nocoast-spiced-cran-apple.jpg",
    "chip": "ROSIN \u00b7 LIMITED",
    "badge": null,
    "sizes": [
@@ -979,5 +979,6 @@
   "<b>50% OFF</b> select THC drinks \u00b7 while they last"
  ],
  "theme": "holiday",
- "bezel": 30
+ "bezel": 30,
+ "splash": "nocoast"
 }

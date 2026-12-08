@@ -69,7 +69,8 @@ Rules, in order:
    batch-only deals whose batches are sold out (rule 2).
 Change nothing else (layout, titles, wording of untouched items).
 Report any type corrections in the summary (item: old → new). Keep the `theme` value exactly as it is
-(e.g. "green-wednesday" or ""); only the owner switches themes. Likewise keep `bezel` (the gap between TVs) as is.
+(e.g. "green-wednesday" or ""); only the owner switches themes. Likewise keep `bezel` (the gap between TVs) as is,
+and keep `splash` as is (e.g. "nocoast" = the NoCoast Rosin Gummies full-wall splash every ~5½ min; "" = off).
 
 ## 4. Render and publish (only if something changed)
 - `python3 kit/render.py kit index.html` (validates the data, writes index.html and data.json).

@@ -261,6 +261,7 @@ function setTheme(name) {                        // e.g. "green-wednesday"; empt
   if (want) document.body.classList.add(want);
 }
 setTheme(__THEME__);
+let SPLASH = __SPLASH__;                         // full-wall product splash, e.g. "nocoast"; empty = off
 // Gap between neighbouring TVs (bezels + spacing), in menu pixels (1920 = one TV's width).
 // The ticker on each TV is shifted by it so letters "travel" across the gap instead of jumping it.
 let BEZEL = __BEZEL__;
@@ -418,6 +419,7 @@ async function refresh() {
     if (!d.flower || !d.prerolls || !d.vapes || !d.ticker) return;
     if (d.build && d.build !== BUILD) { location.reload(); return; }   // page design changed: load the new one
     setTheme(d.theme);
+    SPLASH = d.splash || "";
     if (typeof d.bezel === "number" && d.bezel !== BEZEL) { BEZEL = d.bezel; fit(); }
     const sig = JSON.stringify({ flower: d.flower, prerolls: d.prerolls, vapes: d.vapes, ticker: d.ticker });
     if (sig === lastSig) return;
@@ -671,6 +673,107 @@ document.addEventListener("dblclick", () => { if (!document.fullscreenElement) d
       const x = f.x + Math.sin(t * f.sf + f.ph * 6.28) * f.sw;
       f.el.style.transform = `translate(${x}px,${y}px)`;
     }
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<script>
+// NoCoast Rosin Gummies splash (data.json "splash": "nocoast"), works with any theme.
+// Every CYCLE seconds it wipes in across all three wall TVs for SHOW seconds, then wipes out:
+// Vapes TV = headline, Prerolls TV = the five pouches, Flower TV = the flavors.
+// Style follows the NoCoast marketing kit: black, scrolling "ROSIN GUMMIES" type, cream swoosh, colored flavor bars.
+// Everything is computed from the shared clock, so the three Fire sticks draw the same frame.
+(function () {
+  const CYCLE = 336, START = 75, SHOW = 15, WIPE = 1.2;   // about every 5½ minutes, 15 s on screen
+  const FLAVORS = [
+    ["Peaches and Cream", "peaches-and-cream", "#F4736A"],
+    ["Black Tea Lemonade", "black-tea-lemonade", "#C98A1E"],
+    ["Pineapple Mango", "pineapple-mango", "#F5BE24"],
+    ["Cherry Limeade", "cherry-limeade", "#C9222C"],
+    ["Spiced Cran-Apple", "spiced-cran-apple", "#7C1016"]];
+  const BARS = [2, 1, 0, 3, 4];                             // flavor bar order (as in the kit)
+  const css = document.createElement("style");
+  css.textContent = `
+  .ncs { position: absolute; inset: 0; z-index: 8; pointer-events: none; overflow: hidden; visibility: hidden; background: #0c0c0c;
+    clip-path: inset(0 100% 0 0); font-family: var(--display); color: #fff; }
+  .ncs .anim, .ncs .pouch, .ncs .row { will-change: transform, opacity; }
+  .ncs .rows { position: absolute; inset: 0; }
+  .ncs .row { position: absolute; left: 0; white-space: nowrap; font-weight: 900; font-size: 150px; line-height: 1; letter-spacing: 4px; color: #1a1a1a; }
+  .ncs .swoosh { position: absolute; left: 0; top: 0; }
+  .ncs .blk { position: absolute; top: 0; width: 1920px; height: 1080px; box-sizing: border-box; }
+  .ncs .b0 { left: 0; padding: 0 0 0 150px; display: flex; flex-direction: column; justify-content: center; }
+  .ncs .b1 { left: 1920px; }
+  .ncs .b2 { left: 3840px; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; }
+  .ncs .kick { align-self: flex-start; font-weight: 800; font-size: 44px; letter-spacing: 10px; color: #0c0c0c; background: #E7A92B;
+    padding: 12px 30px 10px; border-radius: 12px; margin-bottom: 34px; }
+  .ncs .new { font-weight: 900; font-size: 250px; line-height: .82; letter-spacing: -4px; color: #E7A92B; }
+  .ncs .brand { font-weight: 900; font-size: 270px; line-height: .9; letter-spacing: -6px; margin-top: 10px; }
+  .ncs .brand .o { display: inline-block; font-size: .5em; vertical-align: .62em; margin: 0 .02em; border-bottom: .11em solid #fff; line-height: .9; letter-spacing: 0; }
+  .ncs .what { font-weight: 900; font-size: 104px; letter-spacing: 3px; line-height: 1; margin-top: 26px; color: #F2E4D4; }
+  .ncs .what2 { font-family: var(--body); font-weight: 700; font-size: 46px; letter-spacing: 1px; color: #bdb4aa; margin-top: 30px; }
+  .ncs .pouch { position: absolute; left: 0; top: 0; height: 620px; filter: drop-shadow(0 26px 30px rgba(0,0,0,.55)); }
+  .ncs .stamp { position: absolute; left: 1420px; top: 690px; width: 300px; height: 300px; }
+  .ncs .fl { width: 1240px; box-sizing: border-box; white-space: nowrap; position: relative; height: 132px; margin: 0 0 22px; padding: 0 70px 0 70px; border-radius: 66px 0 0 66px;
+    display: flex; align-items: center; font-weight: 900; font-size: 64px; letter-spacing: 3px; text-transform: uppercase; color: #fff; box-shadow: 0 14px 30px rgba(0,0,0,.45); }
+    .ncs .info { margin: 26px 120px 0 0; text-align: right; }
+  .ncs .info .mg { font-family: var(--body); font-weight: 700; font-size: 48px; color: #F2E4D4; letter-spacing: 1px; }
+  .ncs .info .pr { font-weight: 900; font-size: 120px; line-height: 1; color: #E7A92B; margin-top: 8px; }
+  .ncs .info .pr small { font-family: var(--body); font-weight: 700; font-size: 40px; color: #bdb4aa; margin-left: 14px; letter-spacing: 1px; }
+  .ncs .rule { position: absolute; left: 0; right: 0; height: 14px; background: #E7A92B; }
+  .ncs .rule.t { top: 0 } .ncs .rule.b { bottom: 0 }`;
+  document.head.appendChild(css);
+
+  const rowText = "ROSIN GUMMIES ".repeat(14);
+  const stamp = `<svg class="stamp anim" viewBox="0 0 300 300"><defs><path id="ncsc" d="M150 150 m-112 0 a112 112 0 1 1 224 0 a112 112 0 1 1 -224 0"/></defs>
+    <circle cx="150" cy="150" r="146" fill="#0c0c0c"/><circle cx="150" cy="150" r="140" fill="none" stroke="#E7A92B" stroke-width="8"/>
+    <circle cx="150" cy="150" r="86" fill="none" stroke="#E7A92B" stroke-width="4"/>
+    <text font-family="Archivo, Arial Black, sans-serif" font-weight="900" font-size="30" letter-spacing="6" fill="#E7A92B"><textPath href="#ncsc">NEW ARRIVAL ★ NEW ARRIVAL ★ </textPath></text>
+    <rect x="18" y="122" width="264" height="58" rx="8" fill="#F2E4D4" stroke="#E7A92B" stroke-width="5" transform="rotate(-8 150 150)"/>
+    <text x="150" y="166" text-anchor="middle" font-family="Archivo, Arial Black, sans-serif" font-weight="900" font-size="40" fill="#B57A12" transform="rotate(-8 150 150)">NEW ARRIVAL</text></svg>`;
+  const box = document.createElement("div"); box.className = "ncs";
+  box.innerHTML = `<div class="rows">${[0, 1, 2, 3, 4, 5, 6].map(k => `<div class="row" style="top:${-30 + k * 160}px">${rowText}</div>`).join("")}</div>
+    <svg class="swoosh" width="5760" height="1080" viewBox="0 0 5760 1080"><path d="M1980 1080 C2140 760 2060 470 2330 300 C2620 120 2980 250 3260 150 C3480 70 3640 20 3760 -20 L3850 -20 L3850 1080 Z" fill="#F2E4D4"/></svg>
+    <div class="blk b0"><div class="kick anim">JUST LANDED</div><div class="new anim">NEW</div>
+      <div class="brand anim">N<span class="o">o</span>COAST</div><div class="what anim">ROSIN GUMMIES</div>
+      <div class="what2 anim">Five flavors · rosin-infused</div></div>
+    <div class="blk b1">${FLAVORS.map(f => `<img class="pouch" src="img/promo/nocoast-${f[1]}.webp" alt="">`).join("")}${stamp}</div>
+    <div class="blk b2">${BARS.map(i => `<div class="fl anim" style="background:${FLAVORS[i][2]}">${FLAVORS[i][0]}</div>`).join("")}
+      <div class="info anim"><div class="mg">100mg pack · 10 gummies · 10mg each</div><div class="pr">$33<small>each flavor</small></div></div></div>
+    <div class="rule t"></div><div class="rule b"></div>`;
+  document.getElementById("stage").appendChild(box);
+  const rows = [...box.querySelectorAll(".row")];
+  const left = [...box.querySelectorAll(".b0 .anim")], bars = [...box.querySelectorAll(".b2 .fl")];
+  const info = box.querySelector(".b2 .info"), stampEl = box.querySelector(".stamp");
+  const pouches = [...box.querySelectorAll(".pouch")];
+  // fan of pouches on the Prerolls TV (x = centre, in that TV's pixels), Pineapple Mango in front
+  const FAN = [[470, 600, -15, .88], [700, 565, -7, .94], [960, 540, 0, 1.04], [1220, 565, 7, .94], [1450, 600, 15, .88]];
+  const ZORD = [1, 2, 4, 3, 1];
+  pouches.forEach((p, i) => p.style.zIndex = ZORD[i]); stampEl.style.zIndex = 6;
+  const ease = x => x < 0 ? 0 : x > 1 ? 1 : 1 - Math.pow(1 - x, 3);
+  const back = x => { x = x < 0 ? 0 : x > 1 ? 1 : x; const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+  const bez = () => (typeof BEZEL === "number" ? BEZEL : 0);
+  function toStage(P, wall) { return ONLY >= 0 ? P - ONLY * bez() : P * 5760 / wall; }
+  function frame() {
+    requestAnimationFrame(frame);
+    const on = SPLASH === "nocoast";
+    let t = window.SPLASH_T !== undefined ? window.SPLASH_T : ((clock() / 1000 - START) % CYCLE + CYCLE) % CYCLE;
+    if (!on || t >= SHOW) { if (box.style.visibility !== "hidden") box.style.visibility = "hidden"; return; }
+    box.style.visibility = "visible";
+    const wall = 5760 + 2 * bez();
+    const inF = ease(t / WIPE), outF = ease((t - (SHOW - WIPE)) / WIPE);
+    const r = 5760 - toStage(inF * wall, wall), l = toStage(outF * wall, wall);
+    box.style.clipPath = `inset(0 ${Math.max(0, r)}px 0 ${Math.max(0, l)}px)`;
+    rows.forEach((el, k) => el.style.transform = `translateX(${(k % 2 ? -900 : -1500) + (k % 2 ? -1 : 1) * t * 45}px)`);
+    left.forEach((el, j) => { const f = ease((t - .35 - j * .16) / .7); el.style.opacity = f; el.style.transform = `translateY(${(1 - f) * 70}px)`; });
+    pouches.forEach((el, i) => {
+      const [x, y, rot, s] = FAN[i], st = .7 + [2, 1, 0, 1, 2][i] * .14, f = back((t - st) / .9), a = ease((t - st) / .4);
+      const bob = Math.sin(t * 1.6 + i * 1.3) * 10;
+      el.style.opacity = a;
+      el.style.transform = `translate(${x - 240}px, ${y - 310 + (1 - f) * 520 + bob}px) rotate(${rot * f}deg) scale(${s})`;
+    });
+    { const f = back((t - 2.0) / .8); stampEl.style.opacity = ease((t - 2.0) / .3); stampEl.style.transform = `rotate(${-30 + 22 * f + Math.sin(t * .8) * 3}deg) scale(${.4 + .6 * f})`; }
+    bars.forEach((el, j) => { const f = ease((t - 1.1 - j * .14) / .7); el.style.transform = `translateX(${(1 - f) * 1500}px)`; });
+    { const f = ease((t - 2.0) / .7); info.style.opacity = f; info.style.transform = `translateY(${(1 - f) * 50}px)`; }
   }
   requestAnimationFrame(frame);
 })();
