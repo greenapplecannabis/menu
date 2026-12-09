@@ -370,6 +370,24 @@
    ]
   },
   {
+   "n": "Fog Dog",
+   "b": "Northpark Cannabis Co.",
+   "t": "Indica",
+   "thc": 16.6,
+   "fl": "Earthy \u2022 Pine \u2022 Diesel",
+   "ef": "Relaxed \u2022 Calm \u2022 Sleepy",
+   "img": "img/placeholder.jpg",
+   "chip": "10-PACK MINIS",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "10-Pack 3.5g",
+     "p": 4000,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Franken Pine",
    "b": "Minny Grown",
    "t": "Hybrid",
@@ -521,13 +539,13 @@
  ],
  "vapes": [
   {
-   "n": "OG Kush",
+   "n": "Northern Lights",
    "b": "Northpark",
-   "t": "Hybrid",
-   "thc": 82.23,
-   "fl": "Pine \u2022 Lemon \u2022 Fuel",
-   "ef": "Relaxed \u2022 Euphoric \u2022 Uplifted",
-   "img": "img/vapes-og-kush-1g-cart.jpg",
+   "t": "Indica",
+   "thc": 74.911,
+   "fl": "Sweet \u2022 Earthy \u2022 Pine",
+   "ef": "Relaxed \u2022 Sleepy \u2022 Happy",
+   "img": "img/placeholder.jpg",
    "chip": "1G CART",
    "badge": null,
    "sizes": [
@@ -582,6 +600,42 @@
    "fl": "Bubblegum \u2022 Fruit \u2022 Pine",
    "ef": "Relaxed \u2022 Calm \u2022 Happy",
    "img": "img/vapes-dabbalicious-1g-disposable.jpg",
+   "chip": "1G DISPOSABLE",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 7499,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Maui Wowie",
+   "b": "Northpark",
+   "t": "Sativa",
+   "thc": 75.558,
+   "fl": "Pineapple \u2022 Tropical \u2022 Citrus",
+   "ef": "Uplifted \u2022 Energetic \u2022 Creative",
+   "img": "img/vapes-trainwreck-1g-disposable.jpg",
+   "chip": "1G DISPOSABLE",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 7499,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Pink Rozay",
+   "b": "Northpark",
+   "t": "Indica",
+   "thc": 79.529,
+   "fl": "Floral \u2022 Berry \u2022 Citrus",
+   "ef": "Relaxed \u2022 Happy \u2022 Calm",
+   "img": "img/vapes-pink-rozay-1g-disposable.jpg",
    "chip": "1G DISPOSABLE",
    "badge": null,
    "sizes": [
