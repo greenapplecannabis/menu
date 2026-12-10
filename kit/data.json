@@ -19,24 +19,6 @@
    ]
   },
   {
-   "n": "Cap Junky",
-   "b": "Campfire Cannabis",
-   "t": "Hybrid",
-   "thc": 24.84,
-   "fl": "Menthol \u2022 Gas \u2022 Pine",
-   "ef": "Potent \u2022 Relaxed \u2022 Calm",
-   "img": "img/flower-runtz.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "7g",
-     "p": 10200,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Fight Club",
    "b": "Campfire Cannabis",
    "t": "Sativa Dom. Hybrid",
@@ -146,24 +128,6 @@
      "l": "3.5g",
      "p": 4900,
      "s": 4165
-    }
-   ]
-  },
-  {
-   "n": "Hippie Crasher",
-   "b": "Float Cannabis",
-   "t": "Indica",
-   "thc": 20.96,
-   "fl": "Mint \u2022 Vanilla \u2022 Funky",
-   "ef": "Tingly \u2022 Relaxed \u2022 Euphoric",
-   "img": "img/flower-hippie-crasher.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "3.5g",
-     "p": 5600,
-     "s": null
     }
    ]
   },
@@ -384,24 +348,6 @@
      "l": "10-Pack 3.5g",
      "p": 4000,
      "s": 2400
-    }
-   ]
-  },
-  {
-   "n": "Franken Pine",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": 26.0,
-   "fl": "Pine \u2022 Zest \u2022 Savory Spice",
-   "ef": "Relaxed \u2022 Calm \u2022 Mellow",
-   "img": "img/prerolls-franken-pine-2-pack.jpg",
-   "chip": "2-PACK",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "2-Pack 1.5g",
-     "p": 2300,
-     "s": null
     }
    ]
   },
