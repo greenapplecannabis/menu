@@ -352,24 +352,6 @@
    ]
   },
   {
-   "n": "Franken Pine",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": 26.0,
-   "fl": "Pine \u2022 Zest \u2022 Savory Spice",
-   "ef": "Relaxed \u2022 Calm \u2022 Mellow",
-   "img": "img/prerolls-franken-pine-2-pack.jpg",
-   "chip": "2-PACK",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "2-Pack 1.5g",
-     "p": 2300,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Gastro Pop",
    "b": "Redwood County Weed Management",
    "t": "Hybrid",
@@ -757,25 +739,6 @@
  ],
  "edibles": [
   {
-   "n": "Aurora Borealis Beary Bliss",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": null,
-   "dose": "200mg \u00b7 10mg each",
-   "fl": "Blackberry",
-   "ef": "",
-   "img": "img/edibles-aurora-borealis-beary-bliss.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "20 ct",
-     "p": 5600,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Black Tea Lemonade",
    "b": "NoCoast",
    "t": "",
@@ -790,25 +753,6 @@
     {
      "l": "10 ct",
      "p": 3300,
-     "s": null
-    }
-   ]
-  },
-  {
-   "n": "Boundary Waters Bluebeary",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": null,
-   "dose": "200mg \u00b7 10mg each",
-   "fl": "Blueberry \u2022 Raspberry",
-   "ef": "",
-   "img": "img/edibles-boundary-waters-bluebeary.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "20 ct",
-     "p": 5600,
      "s": null
     }
    ]
@@ -909,25 +853,6 @@
    ]
   },
   {
-   "n": "Sky High Watermelon",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": null,
-   "dose": "200mg \u00b7 10mg each",
-   "fl": "Watermelon",
-   "ef": "",
-   "img": "img/edibles-sky-high-watermelon.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "20 ct",
-     "p": 5600,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Spiced Cran-Apple",
    "b": "NoCoast",
    "t": "",
@@ -942,25 +867,6 @@
     {
      "l": "10 ct",
      "p": 3300,
-     "s": null
-    }
-   ]
-  },
-  {
-   "n": "St. Croix Tropical Sunrise",
-   "b": "Minny Grown",
-   "t": "Sativa",
-   "thc": null,
-   "dose": "200mg \u00b7 10mg each",
-   "fl": "Tropical Fruit",
-   "ef": "",
-   "img": "img/edibles-st-croix-tropical-sunrise.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "20 ct",
-     "p": 5600,
      "s": null
     }
    ]
