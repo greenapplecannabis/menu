@@ -37,24 +37,6 @@
    ]
   },
   {
-   "n": "Fog Dog",
-   "b": "Northpark Cannabis Co.",
-   "t": "Indica",
-   "thc": 15.721,
-   "fl": "Earthy \u2022 Pine \u2022 Diesel",
-   "ef": "Relaxed \u2022 Calm \u2022 Sleepy",
-   "img": "img/flower-fog-dog.jpg",
-   "chip": null,
-   "badge": "20% OFF",
-   "sizes": [
-    {
-     "l": "3.5g",
-     "p": 4100,
-     "s": 3280
-    }
-   ]
-  },
-  {
    "n": "Froot by the Foot",
    "b": "Mischief Premium",
    "t": "Indica Dom. Hybrid",
@@ -539,24 +521,6 @@
    ]
   },
   {
-   "n": "Dabbalicious",
-   "b": "Stargaze",
-   "t": "Indica",
-   "thc": 85.85,
-   "fl": "Bubblegum \u2022 Fruit \u2022 Pine",
-   "ef": "Relaxed \u2022 Calm \u2022 Happy",
-   "img": "img/vapes-dabbalicious-1g-disposable.jpg",
-   "chip": "1G DISPOSABLE",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "1g",
-     "p": 7499,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Maui Wowie",
    "b": "Northpark",
    "t": "Sativa",
@@ -873,7 +837,7 @@
   }
  ],
  "ticker": [
-  "<b>20% OFF</b> Purple Octane \u00b7 Fog Dog 3.5g",
+  "<b>20% OFF</b> Purple Octane",
   "<b>15% OFF</b> Sunset Tea \u00b7 Gummibears \u00b7 Froot by the Foot",
   "<b>40% OFF</b> Fog Dog 3-pack & 10-pack mini prerolls",
   "<b>15% OFF</b> Float prepacked chillums",
