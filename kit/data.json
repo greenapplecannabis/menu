@@ -78,24 +78,6 @@
    ]
   },
   {
-   "n": "Gorilla Zkittlez",
-   "b": "Float Cannabis",
-   "t": "Indica Dom. Hybrid",
-   "thc": 21.91,
-   "fl": "Fruity \u2022 Sweet \u2022 Earthy",
-   "ef": "Giggly \u2022 Hungry \u2022 Sleepy",
-   "img": "img/flower-hippie-crasher.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "3.5g",
-     "p": 5600,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Gummibears",
    "b": "Mischief Premium",
    "t": "Hybrid",
@@ -174,24 +156,6 @@
      "l": "7g",
      "p": 8900,
      "s": null
-    }
-   ]
-  },
-  {
-   "n": "Sunset Tea",
-   "b": "Redwood County Weed Management",
-   "t": "Hybrid",
-   "thc": 19.8,
-   "fl": "Lemon \u2022 Honey \u2022 Earthy",
-   "ef": "Balanced \u2022 Relaxing \u2022 Mellow",
-   "img": "img/flower-sunset-tea.jpg",
-   "chip": null,
-   "badge": "15% OFF",
-   "sizes": [
-    {
-     "l": "3.5g",
-     "p": 5200,
-     "s": 4420
     }
    ]
   },
@@ -838,7 +802,7 @@
  ],
  "ticker": [
   "<b>20% OFF</b> Purple Octane",
-  "<b>15% OFF</b> Sunset Tea \u00b7 Gummibears \u00b7 Froot by the Foot",
+  "<b>15% OFF</b> Gummibears \u00b7 Froot by the Foot",
   "<b>40% OFF</b> Fog Dog 3-pack & 10-pack mini prerolls",
   "<b>15% OFF</b> Float prepacked chillums",
   "<b>20% OFF</b> Lumi, Nothing But Canna & North hemp edibles",
