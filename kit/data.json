@@ -81,7 +81,7 @@
    "n": "Gummibears",
    "b": "Mischief Premium",
    "t": "Hybrid",
-   "thc": 15.4,
+   "thc": 15.3,
    "fl": "Candy \u2022 Lemon \u2022 Orange Zest",
    "ef": "Happy \u2022 Uplifting \u2022 Creative",
    "img": "img/flower-gummibears.jpg",
@@ -155,24 +155,6 @@
     {
      "l": "7g",
      "p": 8900,
-     "s": null
-    }
-   ]
-  },
-  {
-   "n": "Tamarindo",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": 25.2,
-   "fl": "Sweet Cake \u2022 Funky \u2022 Sour",
-   "ef": "Uplifted \u2022 Calm \u2022 Balanced",
-   "img": "img/flower-tamarindo.jpg",
-   "chip": null,
-   "badge": null,
-   "sizes": [
-    {
-     "l": "3.5g",
-     "p": 5200,
      "s": null
     }
    ]
