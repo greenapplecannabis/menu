@@ -373,6 +373,24 @@
      "s": null
     }
    ]
+  },
+  {
+   "n": "Zesty Parm",
+   "b": "Minny Grown",
+   "t": "Sativa",
+   "thc": 21.9,
+   "fl": "Floral \u2022 Herbal \u2022 Earthy Cheese",
+   "ef": "Energized \u2022 Lively \u2022 Uplifted",
+   "img": "img/prerolls-zesty-parm-2-pack.jpg",
+   "chip": "2-PACK",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "2-Pack 1.5g",
+     "p": 2300,
+     "s": null
+    }
+   ]
   }
  ],
  "vapes": [
@@ -456,24 +474,6 @@
    "fl": "Floral \u2022 Berry \u2022 Citrus",
    "ef": "Relaxed \u2022 Happy \u2022 Calm",
    "img": "img/vapes-pink-rozay-1g-disposable-v2.jpg",
-   "chip": "1G DISPOSABLE",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "1g",
-     "p": 7499,
-     "s": null
-    }
-   ]
-  },
-  {
-   "n": "Trainwreck",
-   "b": "Northpark",
-   "t": "Sativa",
-   "thc": 82.777,
-   "fl": "Lemon \u2022 Pine \u2022 Spice",
-   "ef": "Uplifted \u2022 Euphoric \u2022 Creative",
-   "img": "img/vapes-trainwreck-1g-disposable.jpg",
    "chip": "1G DISPOSABLE",
    "badge": null,
    "sizes": [
