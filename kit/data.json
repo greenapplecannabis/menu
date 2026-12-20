@@ -128,11 +128,6 @@
      "l": "3.5g",
      "p": 5500,
      "s": 4400
-    },
-    {
-     "l": "7g",
-     "p": 9500,
-     "s": 7600
     }
    ]
   },
@@ -370,24 +365,6 @@
     {
      "l": "8-Pack 2.8g",
      "p": 5000,
-     "s": null
-    }
-   ]
-  },
-  {
-   "n": "Zesty Parm",
-   "b": "Minny Grown",
-   "t": "Sativa",
-   "thc": 21.9,
-   "fl": "Floral \u2022 Herbal \u2022 Earthy Cheese",
-   "ef": "Energized \u2022 Lively \u2022 Uplifted",
-   "img": "img/prerolls-zesty-parm-2-pack.jpg",
-   "chip": "2-PACK",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "2-Pack 1.5g",
-     "p": 2300,
      "s": null
     }
    ]
