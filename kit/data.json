@@ -221,24 +221,6 @@
  ],
  "prerolls": [
   {
-   "n": "Bumper OG",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": 18.7,
-   "fl": "Cakey \u2022 Sweet \u2022 Tart",
-   "ef": "Uplifted \u2022 Happy \u2022 Clear",
-   "img": "img/prerolls-bumper-og-2-pack.jpg",
-   "chip": "2-PACK",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "2-Pack 1.5g",
-     "p": 2300,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Fog Dog",
    "b": "Northpark Cannabis Co.",
    "t": "Indica",
@@ -251,24 +233,6 @@
    "sizes": [
     {
      "l": "3-Pack 3g",
-     "p": 4000,
-     "s": 2400
-    }
-   ]
-  },
-  {
-   "n": "Fog Dog",
-   "b": "Northpark Cannabis Co.",
-   "t": "Indica",
-   "thc": 16.6,
-   "fl": "Earthy \u2022 Pine \u2022 Diesel",
-   "ef": "Relaxed \u2022 Calm \u2022 Sleepy",
-   "img": "img/prerolls-fog-dog-10-pack-minis.jpg",
-   "chip": "10-PACK MINIS",
-   "badge": "40% OFF",
-   "sizes": [
-    {
-     "l": "10-Pack 3.5g",
      "p": 4000,
      "s": 2400
     }
@@ -451,6 +415,24 @@
    "fl": "Floral \u2022 Berry \u2022 Citrus",
    "ef": "Relaxed \u2022 Happy \u2022 Calm",
    "img": "img/vapes-pink-rozay-1g-disposable-v2.jpg",
+   "chip": "1G DISPOSABLE",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 7499,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Trainwreck",
+   "b": "Northpark",
+   "t": "Sativa",
+   "thc": 77.89,
+   "fl": "Lemon \u2022 Pine \u2022 Spice",
+   "ef": "Uplifted \u2022 Euphoric \u2022 Creative",
+   "img": "img/vapes-trainwreck-1g-disposable.jpg",
    "chip": "1G DISPOSABLE",
    "badge": null,
    "sizes": [
