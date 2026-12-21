@@ -221,6 +221,24 @@
  ],
  "prerolls": [
   {
+   "n": "Bumper OG",
+   "b": "Minny Grown",
+   "t": "Hybrid",
+   "thc": 18.7,
+   "fl": "Cakey \u2022 Sweet \u2022 Tart",
+   "ef": "Uplifted \u2022 Happy \u2022 Clear",
+   "img": "img/prerolls-bumper-og-2-pack.jpg",
+   "chip": "2-PACK",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "2-Pack 1.5g",
+     "p": 2300,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Fog Dog",
    "b": "Northpark Cannabis Co.",
    "t": "Indica",
@@ -253,6 +271,24 @@
      "l": "10-Pack 3.5g",
      "p": 4000,
      "s": 2400
+    }
+   ]
+  },
+  {
+   "n": "Franken Pine",
+   "b": "Minny Grown",
+   "t": "Hybrid",
+   "thc": 18.1,
+   "fl": "Pine \u2022 Zest \u2022 Savory Spice",
+   "ef": "Relaxed \u2022 Calm \u2022 Mellow",
+   "img": "img/prerolls-franken-pine-2-pack.jpg",
+   "chip": "2-PACK",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "2-Pack 1.5g",
+     "p": 2300,
+     "s": null
     }
    ]
   },
@@ -350,9 +386,63 @@
      "s": null
     }
    ]
+  },
+  {
+   "n": "Zesty Parm",
+   "b": "Minny Grown",
+   "t": "Sativa",
+   "thc": 21.9,
+   "fl": "Floral \u2022 Herbal \u2022 Earthy Cheese",
+   "ef": "Energized \u2022 Lively \u2022 Uplifted",
+   "img": "img/prerolls-zesty-parm-2-pack.jpg",
+   "chip": "2-PACK",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "2-Pack 1.5g",
+     "p": 2300,
+     "s": null
+    }
+   ]
   }
  ],
  "vapes": [
+  {
+   "n": "AK-47",
+   "b": "Minny Grown",
+   "t": "Hybrid",
+   "thc": 85.2,
+   "fl": "Earthy \u2022 Sweet \u2022 Woody",
+   "ef": "Uplifted \u2022 Relaxed \u2022 Happy",
+   "img": "img/placeholder.jpg",
+   "chip": "1G CART",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 6999,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Grandaddy Purp",
+   "b": "Minny Grown",
+   "t": "Indica",
+   "thc": 88.5,
+   "fl": "Grape \u2022 Berry \u2022 Sweet",
+   "ef": "Relaxed \u2022 Sleepy \u2022 Happy",
+   "img": "img/placeholder.jpg",
+   "chip": "1G CART",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 6999,
+     "s": null
+    }
+   ]
+  },
   {
    "n": "Northern Lights",
    "b": "Northpark",
@@ -361,6 +451,24 @@
    "fl": "Sweet \u2022 Earthy \u2022 Pine",
    "ef": "Relaxed \u2022 Sleepy \u2022 Happy",
    "img": "img/vapes-northern-lights-1g-cart.jpg",
+   "chip": "1G CART",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 6999,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "OG Kush",
+   "b": "Minny Grown",
+   "t": "Hybrid",
+   "thc": 84.9,
+   "fl": "Pine \u2022 Lemon \u2022 Fuel",
+   "ef": "Relaxed \u2022 Euphoric \u2022 Uplifted",
+   "img": "img/placeholder.jpg",
    "chip": "1G CART",
    "badge": null,
    "sizes": [
@@ -408,6 +516,42 @@
    ]
   },
   {
+   "n": "AK-47",
+   "b": "Minny Grown",
+   "t": "Hybrid",
+   "thc": 80.3,
+   "fl": "Earthy \u2022 Sweet \u2022 Woody",
+   "ef": "Uplifted \u2022 Relaxed \u2022 Happy",
+   "img": "img/placeholder.jpg",
+   "chip": "1G DISPOSABLE",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 7499,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Blue Dream",
+   "b": "Minny Grown",
+   "t": "Hybrid",
+   "thc": 86.3,
+   "fl": "Blueberry \u2022 Sweet \u2022 Herbal",
+   "ef": "Uplifting \u2022 Relaxed \u2022 Happy",
+   "img": "img/placeholder.jpg",
+   "chip": "1G DISPOSABLE",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 7499,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Maui Wowie",
    "b": "Northpark",
    "t": "Sativa",
@@ -415,6 +559,24 @@
    "fl": "Pineapple \u2022 Tropical \u2022 Citrus",
    "ef": "Uplifted \u2022 Energetic \u2022 Creative",
    "img": "img/vapes-maui-wowie-1g-disposable.jpg",
+   "chip": "1G DISPOSABLE",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 7499,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "OG Kush",
+   "b": "Minny Grown",
+   "t": "Hybrid",
+   "thc": 81.4,
+   "fl": "Pine \u2022 Lemon \u2022 Fuel",
+   "ef": "Relaxed \u2022 Euphoric \u2022 Uplifted",
+   "img": "img/placeholder.jpg",
    "chip": "1G DISPOSABLE",
    "badge": null,
    "sizes": [
