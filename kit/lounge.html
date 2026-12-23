@@ -86,6 +86,26 @@ html, body { height: 100%; margin: 0; background: #050607; color: var(--ink); fo
 .promo .d { font-family: var(--display); font-weight: 900; font-size: 96px; color: var(--gold); margin-top: 30px; }
 .promo .s { font-weight: 700; font-size: 44px; margin-top: 12px; }
 
+/* Holiday Deals slide (promo "holiday-2026") */
+.hol { background: linear-gradient(180deg, #5c0c1c 0%, #8d1228 55%, #4a0916 100%); overflow: hidden; }
+.hol .rays { position: absolute; left: 360px; top: -100px; width: 1200px; height: 1200px; border-radius: 50%; background: repeating-conic-gradient(rgba(255,226,140,.15) 0deg 9deg, rgba(255,226,140,0) 9deg 18deg); animation: hspin 50s linear infinite; }
+@keyframes hspin { from { transform: scale(2) rotate(0) } to { transform: scale(2) rotate(360deg) } }
+.hol .hh { position: absolute; left: 80px; top: 74px; font-family: var(--display); font-weight: 900; font-size: 150px; line-height: 1; letter-spacing: -4px; text-transform: uppercase; color: #fff; text-shadow: 0 8px 0 rgba(0,0,0,.28); }
+.hol .hh em { font-style: normal; color: #FFD35C; }
+.hol .logo { position: absolute; right: 80px; top: 72px; height: 150px; }
+.hol .hp { position: absolute; left: 70px; right: 70px; top: 248px; height: 592px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.hol .hc { background: linear-gradient(180deg, #14553a, #0a2c1d); border: 5px solid #F2C14E; border-radius: 30px; text-align: center; font-family: var(--display); color: #fff; padding: 18px 12px; animation: hpop .7s cubic-bezier(.2,1.5,.4,1) both; }
+.hol .hc:nth-child(1) { animation-delay: .3s } .hol .hc:nth-child(2) { animation-delay: .55s } .hol .hc:nth-child(3) { animation-delay: .8s }
+@keyframes hpop { from { opacity: 0; transform: translateY(260px) scale(.8) } to { opacity: 1; transform: none } }
+.hol .pics { height: 276px; display: flex; justify-content: center; align-items: center; gap: 14px; }
+.hol .pics img { height: 270px; filter: drop-shadow(0 14px 14px rgba(0,0,0,.4)); }
+.hol .hn { font-weight: 800; font-size: 40px; line-height: 1; margin-top: 18px; white-space: nowrap; }
+.hol .hb { font-weight: 900; font-size: 104px; line-height: 1; letter-spacing: -3px; color: #FFD35C; margin-top: 18px; white-space: nowrap; animation: hbeat 1.8s ease-in-out 1.6s infinite; }
+@keyframes hbeat { 0%, 60%, 100% { transform: scale(1) } 25% { transform: scale(1.07) } }
+.hol .hs { font-weight: 800; font-size: 46px; line-height: 1; margin-top: 8px; white-space: nowrap; }
+.hol .hf { position: absolute; left: 70px; right: 70px; top: 862px; height: 84px; display: flex; align-items: center; justify-content: center; gap: 40px; background: #F7F4EC; color: #8d1228; border-radius: 20px; font-family: var(--display); font-weight: 800; font-size: 44px; white-space: nowrap; }
+.hol .hf b { font-weight: 900; }
+
 /* ticker */
 .ticker { position: absolute; left: 0; right: 0; bottom: 0; height: 104px; background: linear-gradient(180deg, #0c1a10, #08130b); border-top: 3px solid var(--green); overflow: hidden; z-index: 4; }
 .ticker .track { position: absolute; top: 0; height: 100%; display: flex; align-items: center; white-space: nowrap; will-change: transform; }
@@ -159,6 +179,9 @@ function setTheme(name) {
   if (name) document.body.classList.add("theme-" + name);
 }
 let THEME = __THEME__; setTheme(THEME);
+let PROMO = __PROMO__;                            // dated promo, e.g. "holiday-2026"; switches itself off at its end date
+const PROMO_END = { "holiday-2026": Date.parse("2026-12-26T17:00:00-06:00") };
+function promoOn(id) { return PROMO === id && Date.now() < PROMO_END[id]; }
 
 function priceHTML(sizes, max) {
   const list = sizes.slice(0, max);
@@ -213,6 +236,7 @@ function buildSlides() {
     for (let i = 0; i < items.length; i += per) deals.push({ kind: "deal", badge, items: items.slice(i, i + per) });
   });
   if (THEME === "green-wednesday") deals.unshift({ kind: "promo" });
+  if (promoOn("holiday-2026")) for (let i = 0; i <= deals.length; i += 3) deals.splice(i, 0, { kind: "holiday" });   // every third deal slot
   DEALS = deals;                                  // deal slots take the next deal in turn, so every deal gets shown
   const out = [];
   menu.forEach((m, i) => {
@@ -243,6 +267,17 @@ function slideHTML(s) {
     return `<div class="kick">The day before Thanksgiving</div><div class="w1">Green</div><div class="w2">Wednesday</div>
       <div class="d">Wed 11/25</div><div class="s">Deals all day long in store</div>`;
   }
+  if (s.kind === "holiday") {
+    const P = "img/promo/";
+    return `<div class="rays"></div><div class="hh">Holiday <em>Deals</em></div><img class="logo" src="img/logo.png" alt="">
+      <div class="hp"><div class="hc"><div class="pics"><img src="${P}holiday-northpark-cart.webp" alt=""><img src="${P}holiday-minny-grown.webp" alt=""></div>
+        <div class="hn">1g carts + disposables</div><div class="hb">10% OFF</div><div class="hs">15% OFF 2 or more</div></div>
+      <div class="hc"><div class="pics"><img src="${P}nocoast-cherry-limeade.webp" alt=""><img src="${P}nocoast-peaches-and-cream.webp" alt=""></div>
+        <div class="hn">NoCoast 100mg gummies</div><div class="hb">2 for $55</div><div class="hs">Regularly $33 each</div></div>
+      <div class="hc"><div class="pics"><img src="${P}holiday-turtle-taffy.webp" alt=""></div>
+        <div class="hn">Turtle Taffy 3.5g</div><div class="hb">$33</div><div class="hs">Regularly $41</div></div></div>
+      <div class="hf"><b>Dec 23–26</b><span>Christmas Eve 9am–1pm · Closed Christmas Day</span></div>`;
+  }
   const m = s.badge.match(/^(\d+%)\s*OFF\s*(.*)$/i);
   const big = m ? `<em>${esc(m[1])}</em> OFF` : esc(s.badge);
   const cats = [...new Set(s.items.map(x => x.cat))].join(" & ");
@@ -262,7 +297,7 @@ function show() {
   let s = SLIDES[idx];
   if (s.kind === "slot") s = DEALS[dealNext++ % DEALS.length];
   const back = layers[1 - front];
-  back.className = "slide" + (s.kind === "deal" ? " deal" : s.kind === "promo" ? " promo" : "");
+  back.className = "slide" + (s.kind === "deal" ? " deal" : s.kind === "promo" ? " promo" : s.kind === "holiday" ? " hol" : "");
   back.innerHTML = slideHTML(s);
   fitText(back, ".it .n", 42, 26); fitText(back, ".dc .n", 36, 22);
   requestAnimationFrame(() => { back.classList.add("on"); layers[front].classList.remove("on"); front = 1 - front; });
@@ -284,7 +319,7 @@ function setTicker(list) {
 function preload() { CATS.forEach(([k]) => (DATA[k] || []).forEach(it => { const im = new Image(); im.src = it.img; })); }
 
 // Live refresh: check data.json every minute; new data takes effect from the next slide.
-let lastSig = JSON.stringify([DATA, TICKER, THEME]);
+let lastSig = JSON.stringify([DATA, TICKER, THEME, PROMO]);
 async function refresh() {
   if (location.protocol === "file:") return;
   try {
@@ -294,9 +329,9 @@ async function refresh() {
     if (!d.flower || !d.ticker) return;
     if (d.build && d.build !== BUILD) { location.reload(); return; }
     const data = { flower: d.flower, prerolls: d.prerolls, vapes: d.vapes, edibles: d.edibles || [] };
-    const sig = JSON.stringify([data, d.ticker, d.theme || ""]);
+    const sig = JSON.stringify([data, d.ticker, d.theme || "", d.promo || ""]);
     if (sig === lastSig) return;
-    lastSig = sig; DATA = data; THEME = d.theme || ""; setTheme(THEME);
+    lastSig = sig; DATA = data; THEME = d.theme || ""; setTheme(THEME); PROMO = d.promo || "";
     if (JSON.stringify(TICKER) !== JSON.stringify(d.ticker)) { TICKER = d.ticker; setTicker(TICKER); }
     SLIDES = buildSlides(); idx = -1; preload();
   } catch (e) {}

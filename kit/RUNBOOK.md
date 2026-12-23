@@ -53,6 +53,12 @@ Rules, in order:
    (q>0). While it counts, it sets that size's price and the badge names the size (e.g. "35% OFF 3.5G").
    Once its batches are sold out, ignore it and fall back to any product-wide deal for that size (e.g.
    back to 20% OFF Purple Octane), as if the batch-only deal had ended.
+   **Quantity deals** (minimum quantity 2 or more, e.g. "1g Vapes: 15% OFF 2 or More", "NoCoast 100mg Gummies -
+   2 for $55", "25% Off 4-pack"): never put them in `s`; the single-item price stays. Show them in the ticker, and for
+   NoCoast 100mg gummies use badge "2 FOR $55" (with `s` null) while that deal is active, else null.
+   When "10% OFF 1g Vapes" and "15% OFF 2 or More" are both active, 1g carts/disposables get the 10% price and badge
+   "10% OFF", with one ticker line for both. These two deals do not add together.
+   **Fixed-price deals** (e.g. "Turtle Taffy 3.5g - $33"): `s` = that price, badge "NOW $33".
 3. **New in-stock product** not on the menu → add it. Type (`t`) from Flowhub Strain Species (the `type`
    that `agg` gives); only when that is blank, from the description, else a web search. Taste/feel from
    the Flowhub description, else a quick web search of the strain, best effort, 3 words each. Image: reuse an existing
@@ -66,10 +72,12 @@ Rules, in order:
 6. Skip samples, display units, $0 items, accessories, and non-cannabis products.
 7. **Ticker** (`ticker` array, HTML allowed: `<b>NN% OFF</b> what`) → one line per active
    customer-facing deal, short and plain, like the existing lines. Remove lines for ended deals, including
-   batch-only deals whose batches are sold out (rule 2).
+   batch-only deals whose batches are sold out (rule 2). Keep the "HOLIDAY HOURS" line through
+   Dec 24, 2026 and remove it on the first run after that.
 Change nothing else (layout, titles, wording of untouched items).
 Report any type corrections in the summary (item: old → new). Keep the `theme` value exactly as it is
 (e.g. "green-wednesday" or ""); only the owner switches themes. Likewise keep `bezel` (the gap between TVs) as is,
+keep `promo` as is (e.g. "holiday-2026" = the Holiday Deals takeover on the wall and slide in the lounge; it hides itself after Dec 26, 2026 5pm),
 and keep `splash` as is (e.g. "nocoast" = the NoCoast Rosin Gummies full-wall splash every ~5½ min; "" = off).
 
 ## 4. Render and publish (only if something changed)
