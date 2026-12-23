@@ -19,10 +19,51 @@
    ]
   },
   {
+   "n": "Cap Junky",
+   "b": "Campfire Cannabis",
+   "t": "Hybrid",
+   "thc": 24.84,
+   "fl": "Menthol • Gas • Pine",
+   "ef": "Potent • Relaxed • Calm",
+   "img": "img/flower-runtz.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "3.5g",
+     "p": 5200,
+     "s": null
+    },
+    {
+     "l": "7g",
+     "p": 9500,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Donny Burger",
+   "b": "Campfire Cannabis",
+   "t": "Indica Dom. Hybrid",
+   "thc": 24.16,
+   "fl": "Pepper • Cheese • Citrus",
+   "ef": "Uplifted • Relaxed • Calm",
+   "img": "img/flower-runtz.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "3.5g",
+     "p": 5200,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Fight Club",
    "b": "Campfire Cannabis",
    "t": "Sativa Dom. Hybrid",
-   "thc": 19.67,
+   "thc": 19.665,
    "fl": "Citrus • Fruit • Diesel",
    "ef": "Uplifted • Creative • Focused",
    "img": "img/flower-runtz.jpg",
@@ -78,6 +119,29 @@
    ]
   },
   {
+   "n": "Guava",
+   "b": "Campfire Cannabis",
+   "t": "Sativa Dom. Hybrid",
+   "thc": 18.8,
+   "fl": "Tropical • Sweet • Creamy",
+   "ef": "Talkative • Focused • Energetic",
+   "img": "img/flower-runtz.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "3.5g",
+     "p": 4500,
+     "s": null
+    },
+    {
+     "l": "7g",
+     "p": 7900,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Gummibears",
    "b": "Mischief Premium",
    "t": "Hybrid",
@@ -109,6 +173,24 @@
     {
      "l": "3.5g",
      "p": 5600,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Lemon Meringue",
+   "b": "Campfire Cannabis",
+   "t": "Sativa Dom. Hybrid",
+   "thc": 27.32,
+   "fl": "Lemon • Citrus • Nutty",
+   "ef": "Energetic • Focused • Uplifted",
+   "img": "img/flower-runtz.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "3.5g",
+     "p": 5500,
      "s": null
     }
    ]
@@ -215,6 +297,24 @@
   }
  ],
  "prerolls": [
+  {
+   "n": "Bubble Bath",
+   "b": "Campfire Cannabis",
+   "t": "Indica Dom. Hybrid",
+   "thc": 19.23,
+   "fl": "Earthy • Pine • Lavender",
+   "ef": "Relaxed • Happy • Focused",
+   "img": "img/placeholder.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 1200,
+     "s": null
+    }
+   ]
+  },
   {
    "n": "Bumper OG",
    "b": "Minny Grown",
@@ -342,10 +442,28 @@
    ]
   },
   {
+   "n": "Mac Stomper",
+   "b": "Campfire Cannabis",
+   "t": "Hybrid",
+   "thc": 23.72,
+   "fl": "Berry • Grape • Sour Lemon",
+   "ef": "Uplifted • Calm • Relaxed",
+   "img": "img/placeholder.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 1400,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Night Hawk",
    "b": "Minny Grown",
    "t": "Indica",
-   "thc": 18.7,
+   "thc": 18.4,
    "fl": "Citrus • Zest • Forest Pine",
    "ef": "Relaxed • Calm • Body Relief",
    "img": "img/prerolls-night-hawk-2-pack.jpg",
@@ -355,6 +473,24 @@
     {
      "l": "2-Pack 1.5g",
      "p": 2300,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Purple Octane",
+   "b": "Campfire Cannabis",
+   "t": "Indica Dom. Hybrid",
+   "thc": 15.83,
+   "fl": "Grape • Diesel • Pepper",
+   "ef": "Lifted • Euphoric • Relaxed",
+   "img": "img/placeholder.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 1200,
      "s": null
     }
    ]
