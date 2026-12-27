@@ -795,7 +795,7 @@ document.addEventListener("dblclick", () => { if (!document.fullscreenElement) d
 <script>
 // New Year Deals takeover (data.json "promo": "newyear-2026"; switches itself off after Dec 31, 7pm).
 // About every two minutes it bursts across all three TVs: Vapes TV = NoCoast, Prerolls TV = title + hours
-// (from Dec 30: Minny Grown prerolls), Flower TV = $40 eighths. Timed off the shared clock and spaced so it never meets the NoCoast splash.
+// (Minny Grown prerolls; hours in the footer), Flower TV = $40 eighths. Timed off the shared clock and spaced so it never meets the NoCoast splash.
 (function () {
   const CYCLE = 112, START = 14, SHOW = 18, WIPE = .9;
   const css = document.createElement("style");
@@ -843,20 +843,19 @@ document.addEventListener("dblclick", () => { if (!document.fullscreenElement) d
         <img data-x="500" data-y="320" data-r="6" data-h="570" src="${P}ny-preroll-night-hawk.webp" alt="">
         <div class="a t1" style="left:1010px;top:360px;font-size:78px">Minny Grown<br>preroll 2-packs</div>
         <div class="a huge gold" style="left:1000px;top:584px;font-size:250px;letter-spacing:-9px"><span style="font-size:.46em;letter-spacing:-2px;margin-right:22px;color:#fff">2 for</span>$38</div>
-        <div class="a t1" style="left:1010px;top:830px;font-size:54px;color:#e5d8f5">Regularly $23 · Dec 30–31 only</div></div>
+        <div class="a t1" style="left:1010px;top:830px;font-size:54px;color:#e5d8f5">Regularly $23 each</div></div>
       <div class="foot"><span class="early">December 27–31</span><span class="late">Open New Year’s Eve + New Year’s Day 11am–7pm</span></div></div>
     <div class="blk b2"><div class="rays"></div>
       <div class="a kick" style="left:960px;top:84px">NEW YEAR DEAL</div>
       <div class="a t1" style="left:960px;top:206px;font-size:88px">Runtz +<br>Fight Club 3.5g</div>
       <div class="a huge gold" style="left:940px;top:450px;font-size:400px">$40</div>
       <div class="a pill" style="left:960px;top:800px;font-size:72px;padding:20px 34px 16px">Regularly <s>$50</s></div>
-      <img data-x="110" data-y="120" data-r="-6" data-h="560" src="${P}ny-runtz.webp" alt="">
-      <img data-x="320" data-y="480" data-r="3" data-h="440" src="${P}ny-fight-club.webp" alt="">
+      <img data-x="90" data-y="240" data-r="0" data-h="640" src="${P}ny-campfire-bag.webp" alt="">
       <div class="foot">Campfire Cannabis eighths · through Dec 31</div></div>
     <div class="shine"></div>`;
   document.getElementById("stage").appendChild(box);
-  // the preroll deal runs Dec 30-31 only: swap the middle TV over at midnight on the 30th
-  const setDay = () => { const late = Date.now() >= Date.parse("2026-12-30T00:00:00-06:00") || window.PROMO_LATE; box.querySelectorAll(".early").forEach(e => e.style.display = late ? "none" : ""); box.querySelectorAll(".late").forEach(e => e.style.display = late ? "" : "none"); };
+  // the preroll deal runs all week, so the middle TV always shows the .late version
+  const setDay = () => { const late = true; box.querySelectorAll(".early").forEach(e => e.style.display = late ? "none" : ""); box.querySelectorAll(".late").forEach(e => e.style.display = late ? "" : "none"); };
   setDay(); setInterval(setDay, 60000); window.nySetDay = setDay;
   const blks = [...box.querySelectorAll(".blk")], shine = box.querySelector(".shine");
   const rays = blks.map(b => b.querySelector(".rays")), text = blks.map(b => [...b.querySelectorAll(".a")]);

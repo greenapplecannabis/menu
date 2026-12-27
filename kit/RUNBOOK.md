@@ -59,7 +59,7 @@ Rules, in order:
    When "10% OFF 1g Vapes" and "15% OFF 2 or More" are both active, 1g carts/disposables get the 10% price and badge
    "10% OFF", with one ticker line for both. These two deals do not add together.
    **Fixed-price deals** (e.g. "Turtle Taffy 3.5g - $33"): `s` = that price, badge "NOW $33". "Runtz & Fight Club 3.5g - $40" (through Dec 31, 2026):
-   `s` = 4000 on the 3.5g size only, badge "$40 EIGHTHS". "Minny Grown Preroll 2-Packs - 2 for $38" (Dec 30-31, 2026) is a
+   `s` = 4000 on the 3.5g size only, badge "$40 EIGHTHS". "Minny Grown Preroll 2-Packs - 2 for $38" (Dec 27-31, 2026) is a
    quantity deal: on those days only, badge "2 FOR $38" with `s` null, plus one ticker line.
 3. **New in-stock product** not on the menu → add it. Type (`t`) from Flowhub Strain Species (the `type`
    that `agg` gives); only when that is blank, from the description, else a web search. Taste/feel from
