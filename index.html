@@ -229,6 +229,33 @@ body.theme-holiday { --gold: #F2C14E; --cran: #E63950; --snow: #F7F4EC; }
 .promo-holiday .hltag { background: var(--cran); color: #fff; border-color: #fff; }
 .promo-holiday .card.deal { border-color: var(--gold); box-shadow: 0 0 0 3px var(--gold), 0 18px 40px rgba(0,0,0,.45); }
 .promo-holiday .badge { font-size: 34px; padding: 7px 18px; border: 3px solid #fff; animation: beat 1.8s ease-in-out infinite; transform-origin: 0 0; }
+/* ---------- New Year theme (data.json "theme": "newyear") — midnight navy, champagne gold, confetti ---------- */
+:root { --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0c1 7.5 4.5 11 12 12-7.5 1-11 4.500-12 12-1-7.500-4.500-11-12-12C7.500 11 11 7.500 12 0z'/%3E%3C/svg%3E"); }
+body.theme-newyear { --gold: #FFD35C; }
+.theme-newyear .stage { background: radial-gradient(1300px 620px at 50% -14%, rgba(255,211,92,.20) 0%, rgba(255,211,92,0) 70%),
+  linear-gradient(180deg, #101a4a 0%, #0a1033 55%, #060a22 100%); }
+.theme-newyear .glow { background: radial-gradient(closest-side, rgba(255,211,92,.10), rgba(255,211,92,0)); }
+.theme-newyear .head { z-index: 2; }
+.theme-newyear .head h2 { background: linear-gradient(180deg, #FFF6D8 0%, #FFD35C 55%, #D99A2B 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.theme-newyear .head h2 small { color: #DDE4FF; -webkit-text-fill-color: #DDE4FF; }
+.theme-newyear .card { background: linear-gradient(180deg, #1b2762 0%, #121b49 100%); border-color: #3a4a94;
+  box-shadow: 0 18px 40px rgba(0,0,0,.45), inset 0 2px 0 rgba(255,211,92,.35); }
+.theme-newyear .price { border-top-color: #3a4a94; }
+.theme-newyear .row .p { color: #fff; }
+.theme-newyear .row .p.sale { color: #FFD35C; }
+.theme-newyear .badge { background: #FFD35C; color: #0b1030; }
+.theme-newyear .chip { background: #0a1033; color: #FFD35C; }
+.theme-newyear .feel span { background: #25337a; border-color: #4254a6; color: #EEF1FF; }
+.theme-newyear .lbl { color: #A9B5EA; }
+.theme-newyear .dots i { background: #3a4a94; }
+.theme-newyear .dots i.on { background: #FFD35C; }
+.theme-newyear .ticker { background: linear-gradient(180deg, #1c2766, #0d1440); border-top: 5px solid #FFD35C; }
+.theme-newyear .ticker .it b { color: #FFD35C; }
+.theme-newyear .ticker .sep { width: 26px; height: 26px; transform: none; border-radius: 0; background: #FFD35C; -webkit-mask: var(--star) center / contain no-repeat; mask: var(--star) center / contain no-repeat; }
+.theme-newyear .hltag, .promo-holiday.theme-newyear .hltag { display: flex; align-items: center; gap: 12px; border: 3px solid #FFF6D8; color: #0b1030; background: #FFD35C; border-radius: 999px;
+  padding: 8px 22px 8px 16px; font-family: var(--display); font-weight: 900; font-size: 30px; letter-spacing: 3px; text-transform: uppercase; white-space: nowrap; }
+.theme-newyear .hltag .flk { width: 32px; height: 32px; background: #0b1030; -webkit-mask: var(--star) center / contain no-repeat; mask: var(--star) center / contain no-repeat; }
+.promo-holiday.theme-newyear .badge { border-color: #0b1030; }
 @keyframes beat { 0%, 60%, 100% { transform: scale(1) } 25% { transform: scale(1.12) } }
 @keyframes tick { from { transform: translateX(0) } to { transform: translateX(var(--tw)) } }
 @keyframes glow { from { transform: translateX(-2600px) } to { transform: translateX(5760px) } }
@@ -262,7 +289,7 @@ body.theme-holiday { --gold: #F2C14E; --cran: #E63950; --snow: #F7F4EC; }
 
 <script>
 const DATA = {"flower": [{"n": "Cap Junky", "b": "Campfire Cannabis", "t": "Hybrid", "thc": 24.84, "fl": "Menthol \u2022 Gas \u2022 Pine", "ef": "Potent \u2022 Relaxed \u2022 Calm", "img": "img/flower-runtz.jpg", "chip": null, "badge": null, "sizes": [{"l": "3.5g", "p": 5200, "s": null}, {"l": "7g", "p": 9500, "s": null}]}, {"n": "Donny Burger", "b": "Campfire Cannabis", "t": "Indica Dom. Hybrid", "thc": 24.16, "fl": "Pepper \u2022 Cheese \u2022 Citrus", "ef": "Uplifted \u2022 Relaxed \u2022 Calm", "img": "img/flower-runtz.jpg", "chip": null, "badge": null, "sizes": [{"l": "3.5g", "p": 5200, "s": null}]}, {"n": "Fight Club", "b": "Campfire Cannabis", "t": "Sativa Dom. Hybrid", "thc": 19.665, "fl": "Citrus \u2022 Fruit \u2022 Diesel", "ef": "Uplifted \u2022 Creative \u2022 Focused", "img": "img/flower-runtz.jpg", "chip": null, "badge": "$40 EIGHTHS", "sizes": [{"l": "3.5g", "p": 5000, "s": 4000}]}, {"n": "Froot by the Foot", "b": "Mischief Premium", "t": "Indica Dom. Hybrid", "thc": 15.8, "fl": "Candy \u2022 Fruit \u2022 Sour Citrus", "ef": "Relaxed \u2022 Calm \u2022 Happy", "img": "img/flower-froot-by-the-foot.jpg", "chip": null, "badge": "15% OFF", "sizes": [{"l": "3.5g", "p": 4900, "s": 4165}]}, {"n": "Giraffe P", "b": "Float Cannabis", "t": "Indica Dom. Hybrid", "thc": 17.36, "fl": "Apricot \u2022 Creamy \u2022 Diesel", "ef": "Happy \u2022 Relaxed \u2022 Euphoric", "img": "img/flower-giraffe-p.jpg", "chip": null, "badge": "15% OFF CHILLUM", "sizes": [{"l": "3.5g", "p": 5500, "s": null}, {"l": ".75g Chillum", "p": 2900, "s": 2465}]}, {"n": "Guava", "b": "Campfire Cannabis", "t": "Sativa Dom. Hybrid", "thc": 18.8, "fl": "Tropical \u2022 Sweet \u2022 Creamy", "ef": "Talkative \u2022 Focused \u2022 Energetic", "img": "img/flower-runtz.jpg", "chip": null, "badge": "$280 OUNCE", "sizes": [{"l": "3.5g", "p": 4500, "s": null}, {"l": "7g", "p": 7900, "s": null}]}, {"n": "Gummibears", "b": "Mischief Premium", "t": "Hybrid", "thc": 15.3, "fl": "Candy \u2022 Lemon \u2022 Orange Zest", "ef": "Happy \u2022 Uplifting \u2022 Creative", "img": "img/flower-gummibears.jpg", "chip": null, "badge": "15% OFF", "sizes": [{"l": "3.5g", "p": 4900, "s": 4165}]}, {"n": "Lemon Fresh", "b": "Float Cannabis", "t": "Sativa Dom. Hybrid", "thc": 18.66, "fl": "Lemon \u2022 Diesel \u2022 Cheese", "ef": "Energetic \u2022 Creative \u2022 Uplifted", "img": "img/flower-hippie-crasher.jpg", "chip": null, "badge": null, "sizes": [{"l": "3.5g", "p": 5600, "s": null}]}, {"n": "Lemon Meringue", "b": "Campfire Cannabis", "t": "Sativa Dom. Hybrid", "thc": 27.32, "fl": "Lemon \u2022 Citrus \u2022 Nutty", "ef": "Energetic \u2022 Focused \u2022 Uplifted", "img": "img/flower-runtz.jpg", "chip": null, "badge": null, "sizes": [{"l": "3.5g", "p": 5500, "s": null}]}, {"n": "Purple Octane", "b": "Campfire Cannabis", "t": "Indica Dom. Hybrid", "thc": 19, "fl": "Grape \u2022 Diesel \u2022 Pepper", "ef": "Euphoric \u2022 Relaxed \u2022 Sleepy", "img": "img/flower-purple-octane.jpg", "chip": null, "badge": "20% OFF", "sizes": [{"l": "3.5g", "p": 5500, "s": 4400}]}, {"n": "Runtz", "b": "Campfire Cannabis", "t": "Hybrid", "thc": 19.4, "fl": "Citrus \u2022 Berry \u2022 Pineapple", "ef": "Euphoric \u2022 Calm \u2022 Relaxed", "img": "img/flower-runtz.jpg", "chip": null, "badge": "$40 EIGHTHS", "sizes": [{"l": "3.5g", "p": 5000, "s": 4000}, {"l": "7g", "p": 8900, "s": null}]}, {"n": "The Soap", "b": "Campfire Cannabis", "t": "Sativa Dom. Hybrid", "thc": 20.2, "fl": "Sour Citrus \u2022 Pine \u2022 Diesel", "ef": "Uplifted \u2022 Energetic \u2022 Happy", "img": "img/flower-runtz.jpg", "chip": null, "badge": "20% OFF", "sizes": [{"l": "7g", "p": 8900, "s": 7120}]}, {"n": "Toad Venom", "b": "Float Cannabis", "t": "Indica Dom. Hybrid", "thc": 17.053, "fl": "Diesel \u2022 Mint \u2022 Earthy", "ef": "Relaxed \u2022 Euphoric \u2022 Happy", "img": "img/flower-toad-venom.jpg", "chip": null, "badge": "15% OFF CHILLUM", "sizes": [{"l": "3.5g", "p": 5500, "s": null}, {"l": ".75g Chillum", "p": 2900, "s": 2465}]}], "prerolls": [{"n": "Bubble Bath", "b": "Campfire Cannabis", "t": "Indica Dom. Hybrid", "thc": 19.23, "fl": "Earthy \u2022 Pine \u2022 Lavender", "ef": "Relaxed \u2022 Happy \u2022 Focused", "img": "img/placeholder.jpg", "chip": null, "badge": null, "sizes": [{"l": "1g", "p": 1200, "s": null}]}, {"n": "Bumper OG", "b": "Minny Grown", "t": "Hybrid", "thc": 18.7, "fl": "Cakey \u2022 Sweet \u2022 Tart", "ef": "Uplifted \u2022 Happy \u2022 Clear", "img": "img/prerolls-bumper-og-2-pack.jpg", "chip": "2-PACK", "badge": "2 FOR $38", "sizes": [{"l": "2-Pack 1.5g", "p": 2300, "s": null}]}, {"n": "Fog Dog", "b": "Northpark Cannabis Co.", "t": "Indica", "thc": 15.425, "fl": "Earthy \u2022 Pine \u2022 Diesel", "ef": "Relaxed \u2022 Calm \u2022 Sleepy", "img": "img/prerolls-fog-dog.jpg", "chip": null, "badge": "40% OFF", "sizes": [{"l": "3-Pack 3g", "p": 4000, "s": 2400}]}, {"n": "Fog Dog", "b": "Northpark Cannabis Co.", "t": "Indica", "thc": 16.6, "fl": "Earthy \u2022 Pine \u2022 Diesel", "ef": "Relaxed \u2022 Calm \u2022 Sleepy", "img": "img/prerolls-fog-dog-10-pack-minis.jpg", "chip": "10-PACK MINIS", "badge": "40% OFF", "sizes": [{"l": "10-Pack 3.5g", "p": 4000, "s": 2400}]}, {"n": "Franken Pine", "b": "Minny Grown", "t": "Hybrid", "thc": 18.1, "fl": "Pine \u2022 Zest \u2022 Savory Spice", "ef": "Relaxed \u2022 Calm \u2022 Mellow", "img": "img/prerolls-franken-pine-2-pack.jpg", "chip": "2-PACK", "badge": "2 FOR $38", "sizes": [{"l": "2-Pack 1.5g", "p": 2300, "s": null}]}, {"n": "Gastro Pop", "b": "Redwood County Weed Management", "t": "Hybrid", "thc": 16.4, "fl": "Grape \u2022 Citrus \u2022 Gas", "ef": "Happy \u2022 Relaxed \u2022 Euphoric", "img": "img/prerolls-gastro-pop.jpg", "chip": null, "badge": null, "sizes": [{"l": "1g", "p": 1400, "s": null}]}, {"n": "Gov. Oranges Alpha", "b": "Fl\u00f6r", "t": "Hybrid", "thc": 10.4, "fl": "Orange \u2022 Citrus \u2022 Earthy", "ef": "Uplifting \u2022 Happy \u2022 Relaxed", "img": "img/prerolls-gov-oranges-alpha.jpg", "chip": null, "badge": null, "sizes": [{"l": ".35g", "p": 900, "s": null}]}, {"n": "Gov. Oranges Sour", "b": "Fl\u00f6r", "t": "Hybrid", "thc": 11.8, "fl": "Sour Orange \u2022 Citrus \u2022 Diesel", "ef": "Euphoric \u2022 Happy \u2022 Relaxed", "img": "img/prerolls-gov-oranges-sour.jpg", "chip": null, "badge": null, "sizes": [{"l": "2-Pack .7g", "p": 1500, "s": null}]}, {"n": "Mac Stomper", "b": "Campfire Cannabis", "t": "Hybrid", "thc": 23.72, "fl": "Berry \u2022 Grape \u2022 Sour Lemon", "ef": "Uplifted \u2022 Calm \u2022 Relaxed", "img": "img/placeholder.jpg", "chip": null, "badge": null, "sizes": [{"l": "1g", "p": 1500, "s": null}]}, {"n": "Night Hawk", "b": "Minny Grown", "t": "Indica", "thc": 18.4, "fl": "Citrus \u2022 Zest \u2022 Forest Pine", "ef": "Relaxed \u2022 Calm \u2022 Body Relief", "img": "img/prerolls-night-hawk-2-pack.jpg", "chip": "2-PACK", "badge": "2 FOR $38", "sizes": [{"l": "2-Pack 1.5g", "p": 2300, "s": null}]}, {"n": "Purple Octane", "b": "Campfire Cannabis", "t": "Indica Dom. Hybrid", "thc": 15.83, "fl": "Grape \u2022 Diesel \u2022 Pepper", "ef": "Lifted \u2022 Euphoric \u2022 Relaxed", "img": "img/placeholder.jpg", "chip": null, "badge": null, "sizes": [{"l": "1g", "p": 1200, "s": null}]}, {"n": "Turtle Taffy", "b": "Fl\u00f6r", "t": "Indica", "thc": 14.8, "fl": "Sweet \u2022 Creamy \u2022 Gassy", "ef": "Happy \u2022 Relaxed \u2022 Euphoric", "img": "img/prerolls-turtle-taffy.jpg", "chip": null, "badge": null, "sizes": [{"l": "2-Pack .7g", "p": 1500, "s": null}, {"l": "8-Pack 2.8g", "p": 5000, "s": null}]}, {"n": "Zesty Parm", "b": "Minny Grown", "t": "Sativa", "thc": 21.9, "fl": "Floral \u2022 Herbal \u2022 Earthy Cheese", "ef": "Energized \u2022 Lively \u2022 Uplifted", "img": "img/prerolls-zesty-parm-2-pack.jpg", "chip": "2-PACK", "badge": "2 FOR $38", "sizes": [{"l": "2-Pack 1.5g", "p": 2300, "s": null}]}], "vapes": [{"n": "AK-47", "b": "Minny Grown", "t": "Hybrid", "thc": 85.2, "fl": "Earthy \u2022 Sweet \u2022 Woody", "ef": "Uplifted \u2022 Relaxed \u2022 Happy", "img": "img/vapes-minny-grown-ak-47-1g-cart-v2.jpg", "chip": "1G CART", "badge": null, "sizes": [{"l": "1g", "p": 6999, "s": null}]}, {"n": "Grandaddy Purp", "b": "Minny Grown", "t": "Indica", "thc": 88.5, "fl": "Grape \u2022 Berry \u2022 Sweet", "ef": "Relaxed \u2022 Sleepy \u2022 Happy", "img": "img/vapes-minny-grown-grandaddy-purp-1g-cart-v2.jpg", "chip": "1G CART", "badge": null, "sizes": [{"l": "1g", "p": 6999, "s": null}]}, {"n": "Northern Lights", "b": "Northpark", "t": "Indica", "thc": 74.911, "fl": "Sweet \u2022 Earthy \u2022 Pine", "ef": "Relaxed \u2022 Sleepy \u2022 Happy", "img": "img/vapes-northern-lights-1g-cart.jpg", "chip": "1G CART", "badge": null, "sizes": [{"l": "1g", "p": 6999, "s": null}]}, {"n": "OG Kush", "b": "Minny Grown", "t": "Hybrid", "thc": 84.9, "fl": "Pine \u2022 Lemon \u2022 Fuel", "ef": "Relaxed \u2022 Euphoric \u2022 Uplifted", "img": "img/vapes-minny-grown-og-kush-1g-cart-v2.jpg", "chip": "1G CART", "badge": null, "sizes": [{"l": "1g", "p": 6999, "s": null}]}, {"n": "Super Sour Diesel", "b": "Northpark", "t": "Sativa", "thc": 79.248, "fl": "Diesel \u2022 Pungent \u2022 Fuel", "ef": "Energetic \u2022 Creative \u2022 Clear", "img": "img/vapes-super-sour-diesel-1g-cart.jpg", "chip": "1G CART", "badge": null, "sizes": [{"l": "1g", "p": 6999, "s": null}]}, {"n": "Trainwreck", "b": "Northpark", "t": "Sativa", "thc": 79.37, "fl": "Lemon \u2022 Pine \u2022 Spice", "ef": "Uplifted \u2022 Euphoric \u2022 Creative", "img": "img/vapes-trainwreck-1g-cart.jpg", "chip": "1G CART", "badge": null, "sizes": [{"l": "1g", "p": 6999, "s": null}]}, {"n": "AK-47", "b": "Minny Grown", "t": "Hybrid", "thc": 80.3, "fl": "Earthy \u2022 Sweet \u2022 Woody", "ef": "Uplifted \u2022 Relaxed \u2022 Happy", "img": "img/vapes-minny-grown-ak-47-1g-disposable-v2.jpg", "chip": "1G DISPOSABLE", "badge": null, "sizes": [{"l": "1g", "p": 7499, "s": null}]}, {"n": "Blue Dream", "b": "Minny Grown", "t": "Hybrid", "thc": 86.3, "fl": "Blueberry \u2022 Sweet \u2022 Herbal", "ef": "Uplifting \u2022 Relaxed \u2022 Happy", "img": "img/vapes-minny-grown-blue-dream-1g-disposable-v2.jpg", "chip": "1G DISPOSABLE", "badge": null, "sizes": [{"l": "1g", "p": 7499, "s": null}]}, {"n": "Maui Wowie", "b": "Northpark", "t": "Sativa", "thc": 75.558, "fl": "Pineapple \u2022 Tropical \u2022 Citrus", "ef": "Uplifted \u2022 Energetic \u2022 Creative", "img": "img/vapes-maui-wowie-1g-disposable.jpg", "chip": "1G DISPOSABLE", "badge": null, "sizes": [{"l": "1g", "p": 7499, "s": null}]}, {"n": "OG Kush", "b": "Minny Grown", "t": "Hybrid", "thc": 81.4, "fl": "Pine \u2022 Lemon \u2022 Fuel", "ef": "Relaxed \u2022 Euphoric \u2022 Uplifted", "img": "img/vapes-minny-grown-og-kush-1g-disposable-v2.jpg", "chip": "1G DISPOSABLE", "badge": null, "sizes": [{"l": "1g", "p": 7499, "s": null}]}, {"n": "Pink Rozay", "b": "Northpark", "t": "Indica", "thc": 79.529, "fl": "Floral \u2022 Berry \u2022 Citrus", "ef": "Relaxed \u2022 Happy \u2022 Calm", "img": "img/vapes-pink-rozay-1g-disposable-v2.jpg", "chip": "1G DISPOSABLE", "badge": null, "sizes": [{"l": "1g", "p": 7499, "s": null}]}, {"n": "Trainwreck", "b": "Northpark", "t": "Sativa", "thc": 77.89, "fl": "Lemon \u2022 Pine \u2022 Spice", "ef": "Uplifted \u2022 Euphoric \u2022 Creative", "img": "img/vapes-trainwreck-1g-disposable.jpg", "chip": "1G DISPOSABLE", "badge": null, "sizes": [{"l": "1g", "p": 7499, "s": null}]}, {"n": "Blue Zushi", "b": "Elevate Botanicals", "t": "Indica Dom. Hybrid", "thc": 71.7, "fl": "Herbal \u2022 Spice \u2022 Pine", "ef": "Euphoric \u2022 Uplifted \u2022 Relaxed", "img": "img/vapes-blue-zushi-hash-rosin-disposable.jpg", "chip": "HASH ROSIN DISPOSABLE", "badge": null, "sizes": [{"l": ".5g", "p": 6000, "s": null}]}, {"n": "Lemon Yacht Club", "b": "Elevate Botanicals", "t": "Sativa Dom. Hybrid", "thc": 71.2, "fl": "Lemon Zest \u2022 Citrus \u2022 Earthy", "ef": "Euphoric \u2022 Creative \u2022 Giggly", "img": "img/vapes-lemon-yacht-club-hash-rosin-disposable.jpg", "chip": "HASH ROSIN DISPOSABLE", "badge": null, "sizes": [{"l": ".5g", "p": 6000, "s": null}]}, {"n": "Mexican Flan", "b": "Elevate Botanicals", "t": "Hybrid", "thc": 71.1, "fl": "Apricot \u2022 Cream \u2022 Fruity", "ef": "Giggly \u2022 Focused \u2022 Calm", "img": "img/vapes-mexican-flan-hash-rosin-disposable.jpg", "chip": "HASH ROSIN DISPOSABLE", "badge": null, "sizes": [{"l": ".5g", "p": 6000, "s": null}]}, {"n": "Strawberry Lemonade", "b": "Elevate Botanicals", "t": "Sativa Dom. Hybrid", "thc": 74.3, "fl": "Lemon \u2022 Strawberry \u2022 Citrus", "ef": "Uplifted \u2022 Alert \u2022 Relaxed", "img": "img/vapes-strawberry-lemonade-hash-rosin-disposable.jpg", "chip": "HASH ROSIN DISPOSABLE", "badge": null, "sizes": [{"l": ".5g", "p": 6000, "s": null}]}, {"n": "Toad Venom", "b": "Elevate Botanicals", "t": "Indica Dom. Hybrid", "thc": 69.8, "fl": "Gas \u2022 Lime \u2022 Pine", "ef": "Euphoric \u2022 Happy \u2022 Heavy", "img": "img/vapes-toad-venom-hash-rosin-disposable.jpg", "chip": "HASH ROSIN DISPOSABLE", "badge": null, "sizes": [{"l": ".5g", "p": 6000, "s": null}]}, {"n": "Gummibears", "b": "Fl\u00f6r", "t": "Hybrid", "thc": 64.7, "fl": "Fruity \u2022 Sweet \u2022 Fuel", "ef": "Happy \u2022 Relaxed \u2022 Balanced", "img": "img/vapes-banana-push-pop-x-gummi-bear-live-rosin.jpg", "chip": "LIVE ROSIN", "badge": null, "sizes": [{"l": ".5g", "p": 6500, "s": null}]}]};
-const BUILD = "a6764c3180";                       // changes whenever the page design changes
+const BUILD = "e5dc5d00b3";                       // changes whenever the page design changes
 function setTheme(name) {                        // e.g. "green-wednesday"; empty = the everyday look
   const cls = [...document.body.classList].filter(c => c.startsWith("theme-"));
   const want = name ? "theme-" + name : "";
@@ -270,11 +297,11 @@ function setTheme(name) {                        // e.g. "green-wednesday"; empt
   cls.forEach(c => document.body.classList.remove(c));
   if (want) document.body.classList.add(want);
 }
-setTheme("holiday");
+setTheme("newyear");
 let PROMO = "newyear-2026";                           // dated promo from data.json, e.g. "holiday-2026"; empty = off
 const PROMO_END = { "holiday-2026": Date.parse("2026-12-26T17:00:00-06:00"), "newyear-2026": Date.parse("2026-12-31T19:00:00-06:00") };   // each promo switches itself off here
 function promoOn(id) { return PROMO === id && Date.now() < PROMO_END[id]; }
-function tagText() { return promoOn("newyear-2026") ? "New Year Deals" : promoOn("holiday-2026") ? "Holiday Deals" : "Happy Holidays"; }
+function tagText() { return promoOn("newyear-2026") ? "New Year Deals" : promoOn("holiday-2026") ? "Holiday Deals" : document.body.classList.contains("theme-newyear") ? "Happy New Year" : "Happy Holidays"; }
 function markPromo() { document.body.classList.toggle("promo-holiday", promoOn("holiday-2026") || promoOn("newyear-2026"));
   document.querySelectorAll(".hltag b").forEach(b => { b.textContent = tagText(); }); }
 markPromo(); setInterval(markPromo, 60000);
@@ -627,6 +654,70 @@ document.addEventListener("dblclick", () => { if (!document.fullscreenElement) d
     lr.style.opacity = red ? 1 : .25; lb.style.opacity = red ? .25 : 1;
     siren.style.background = `radial-gradient(closest-side, ${red ? "rgba(255,31,61,.42)" : "rgba(42,107,255,.48)"}, rgba(0,0,0,0))`;
     siren.style.transform = `translate(${toStage(pC) + CW / 2 - 750}px, ${ROAD - 600}px)`;
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<script>
+// New Year theme (data.json "theme": "newyear"): drifting confetti and small fireworks behind the titles.
+// Positions come from the shared clock, so neighbouring Fire sticks draw the same frame.
+(function () {
+  const LOUNGE = false, TVS = LOUNGE ? 1 : 3, W = 1920 * TVS;
+  const stage = document.getElementById("stage");
+  const css = document.createElement("style");
+  css.textContent = `
+  .nyc { position: absolute; left: 0; top: 0; width: ${W}px; height: 1080px; pointer-events: none; display: none; overflow: hidden; }
+  .theme-newyear .nyc { display: block; }
+  .nyc.back { z-index: 0; } .nyc.front { z-index: 3; }
+  .nyc i { position: absolute; left: 0; top: 0; transform: translateY(-200px); border-radius: 2px; will-change: transform; }
+  .nyc svg { position: absolute; left: 0; top: 0; width: 360px; height: 360px; will-change: transform, opacity; opacity: 0; }`;
+  document.head.appendChild(css);
+  const back = document.createElement("div"); back.className = "nyc back";
+  const front = document.createElement("div"); front.className = "nyc front";
+  const glow = document.getElementById("glow");
+  if (glow) glow.after(back); else stage.prepend(back);
+  stage.appendChild(front);
+  let seed = 77; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const COLS = ["#FFD35C", "#FFF6D8", "#C9D2F5", "#FFD35C", "#8DC63F"], bits = [], bursts = [];
+  function mk(box, s, w, op) {
+    const el = document.createElement("i"); el.style.width = w + "px"; el.style.height = w * (1.4 + rnd()) + "px";
+    el.style.background = COLS[Math.floor(rnd() * COLS.length)]; el.style.opacity = op; box.appendChild(el);
+    bits.push({ el, s, x: s * 1920 + rnd() * 1920, spd: 45 + rnd() * 55, ph: rnd(), sw: 14 + rnd() * 34, sf: .4 + rnd() * .8, rs: (rnd() - .5) * 160, fl: 1.2 + rnd() * 2 });
+  }
+  function burst(col) {                           // rays with a dot at each tip
+    let g = "";
+    for (let r = 0; r < 2; r++) for (let k = 0; k < 14; k++) {
+      const a = (k + r * .5) / 14 * Math.PI * 2, o = r ? 105 : 170, n = r ? 62 : 112, c = Math.cos(a), d = Math.sin(a);
+      g += `<path d="M${180 + c * n} ${180 + d * n}L${180 + c * o} ${180 + d * o}" stroke="${r ? "#FFF6D8" : col}" stroke-width="${r ? 4 : 5}" stroke-linecap="round"/>`;
+    }
+    return `<svg viewBox="0 0 360 360">${g}</svg>`;
+  }
+  for (let s = 0; s < TVS; s++) {
+    ["#FFD35C", "#8FA6FF", "#FF8FB4"].forEach((c, k) => {
+      const d = document.createElement("div"); d.innerHTML = burst(c); const el = d.firstChild; back.appendChild(el);
+      bursts.push({ el, s, x: s * 1920 + (s === 1 ? [745, 1172, 745] : [760, 1130, 480])[k], y: [80, 120, 60][k], at: k * 2.6 + s * .9, z: (s === 1 ? [.62, .6, .55] : [1, .8, .7])[k] });
+    });
+    for (let n = 0; n < 24; n++) mk(back, s, 8 + rnd() * 9, .5 + rnd() * .4);
+    for (let n = 0; n < 6; n++) mk(front, s, 6 + rnd() * 4, .55);
+  }
+  const now = () => window.NY_T !== undefined ? window.NY_T : (typeof clock === "function" ? clock() : Date.now()) / 1000;
+  function frame() {
+    requestAnimationFrame(frame);
+    if (!document.body.classList.contains("theme-newyear")) return;
+    const t = now() % 3600, only = (!LOUNGE && typeof ONLY === "number") ? ONLY : -1;
+    for (const f of bits) {
+      if (only >= 0 && f.s !== only) continue;
+      const y = -40 + ((t * f.spd + f.ph * 1120) % 1120), x = f.x + Math.sin(t * f.sf + f.ph * 6.28) * f.sw;
+      f.el.style.transform = `translate(${x}px,${y}px) rotate(${t * f.rs}deg) scaleX(${Math.cos(t * f.fl + f.ph * 6)})`;
+    }
+    for (const b of bursts) {
+      if (only >= 0 && b.s !== only) continue;
+      const u = ((t - b.at) % 9 + 9) % 9 / 1.9;
+      if (u >= 1) { b.el.style.opacity = 0; continue; }
+      const g = 1 - Math.pow(1 - u, 3);
+      b.el.style.opacity = u < .45 ? .9 : .9 * (1 - (u - .45) / .55);
+      b.el.style.transform = `translate(${b.x - 180}px,${b.y - 180 + u * u * 26}px) scale(${(.12 + .88 * g) * b.z})`;
+    }
   }
   requestAnimationFrame(frame);
 })();

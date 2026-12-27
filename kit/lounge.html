@@ -142,6 +142,25 @@ body.theme-green-wednesday { --gold: #E8945A; }
 .theme-gta6 .ticker { background: linear-gradient(90deg, #2a0b4a 0%, #6b1466 50%, #2a0b4a 100%); border-top: 4px solid #3EF2E8; }
 .theme-gta6 .ticker .t b { color: #FFD84D; }
 .theme-gta6 .ticker .sep { background: #FF3EA5; }
+/* New Year theme — midnight navy, champagne gold, confetti */
+:root { --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0c1 7.5 4.5 11 12 12-7.5 1-11 4.500-12 12-1-7.500-4.500-11-12-12C7.500 11 11 7.500 12 0z'/%3E%3C/svg%3E"); }
+body.theme-newyear { --gold: #FFD35C; }
+.theme-newyear .stage { background: radial-gradient(1300px 620px at 50% -14%, rgba(255,211,92,.20) 0%, rgba(255,211,92,0) 70%),
+  linear-gradient(180deg, #101a4a 0%, #0a1033 55%, #060a22 100%); }
+.theme-newyear .slide { z-index: 1; }
+.theme-newyear .head h2 { background: linear-gradient(180deg, #FFF6D8 0%, #FFD35C 55%, #D99A2B 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.theme-newyear .head h2 small { color: #DDE4FF; -webkit-text-fill-color: #DDE4FF; }
+.theme-newyear .col .cl { color: #FFD35C; }
+.theme-newyear .it, .theme-newyear .dc { background: linear-gradient(180deg, #1b2762 0%, #121b49 100%); border-color: #3a4a94; }
+.theme-newyear .pr .p { color: #fff; }
+.theme-newyear .pr .p.sale { color: #FFD35C; }
+.theme-newyear .it .chip { color: #FFD35C; }
+.theme-newyear .it .tag { background: #FFD35C; color: #0b1030; }
+.theme-newyear .deal { background: radial-gradient(900px 600px at 20% 25%, rgba(255,211,92,.22) 0%, rgba(10,16,51,0) 70%), radial-gradient(1000px 650px at 85% 80%, #2a3a8c 0%, rgba(10,16,51,0) 70%), #0a1033; }
+.theme-newyear .deal .what { color: #fff; }
+.theme-newyear .ticker { background: linear-gradient(180deg, #1c2766, #0d1440); border-top: 5px solid #FFD35C; }
+.theme-newyear .ticker .t b { color: #FFD35C; }
+.theme-newyear .ticker .sep { width: 26px; height: 26px; transform: none; border-radius: 0; background: #FFD35C; -webkit-mask: var(--star) center / contain no-repeat; mask: var(--star) center / contain no-repeat; }
 /* Holiday theme — evergreen night, cranberry, gold, snow */
 :root { --flake: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2.5 2.5M12 2l2.5 2.5M12 22l-2.5-2.5M12 22l2.5-2.5M3.3 7l3.4.9M3.3 7l.9-3.4M20.7 17l-3.4-.9M20.7 17l-.9 3.4M3.3 17l.9 3.4M3.3 17l3.4-.9M20.7 7l-3.4.9M20.7 7l-.9-3.4'/%3E%3C/svg%3E"); }
 body.theme-holiday { --gold: #F2C14E; }
@@ -459,6 +478,70 @@ syncClock(); setInterval(syncClock, 600000);
 })();
 </script>
 
+<script>
+// New Year theme (data.json "theme": "newyear"): drifting confetti and small fireworks behind the titles.
+// Positions come from the shared clock, so neighbouring Fire sticks draw the same frame.
+(function () {
+  const LOUNGE = true, TVS = LOUNGE ? 1 : 3, W = 1920 * TVS;
+  const stage = document.getElementById("stage");
+  const css = document.createElement("style");
+  css.textContent = `
+  .nyc { position: absolute; left: 0; top: 0; width: ${W}px; height: 1080px; pointer-events: none; display: none; overflow: hidden; }
+  .theme-newyear .nyc { display: block; }
+  .nyc.back { z-index: 0; } .nyc.front { z-index: 3; }
+  .nyc i { position: absolute; left: 0; top: 0; transform: translateY(-200px); border-radius: 2px; will-change: transform; }
+  .nyc svg { position: absolute; left: 0; top: 0; width: 360px; height: 360px; will-change: transform, opacity; opacity: 0; }`;
+  document.head.appendChild(css);
+  const back = document.createElement("div"); back.className = "nyc back";
+  const front = document.createElement("div"); front.className = "nyc front";
+  const glow = document.getElementById("glow");
+  if (glow) glow.after(back); else stage.prepend(back);
+  stage.appendChild(front);
+  let seed = 77; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const COLS = ["#FFD35C", "#FFF6D8", "#C9D2F5", "#FFD35C", "#8DC63F"], bits = [], bursts = [];
+  function mk(box, s, w, op) {
+    const el = document.createElement("i"); el.style.width = w + "px"; el.style.height = w * (1.4 + rnd()) + "px";
+    el.style.background = COLS[Math.floor(rnd() * COLS.length)]; el.style.opacity = op; box.appendChild(el);
+    bits.push({ el, s, x: s * 1920 + rnd() * 1920, spd: 45 + rnd() * 55, ph: rnd(), sw: 14 + rnd() * 34, sf: .4 + rnd() * .8, rs: (rnd() - .5) * 160, fl: 1.2 + rnd() * 2 });
+  }
+  function burst(col) {                           // rays with a dot at each tip
+    let g = "";
+    for (let r = 0; r < 2; r++) for (let k = 0; k < 14; k++) {
+      const a = (k + r * .5) / 14 * Math.PI * 2, o = r ? 105 : 170, n = r ? 62 : 112, c = Math.cos(a), d = Math.sin(a);
+      g += `<path d="M${180 + c * n} ${180 + d * n}L${180 + c * o} ${180 + d * o}" stroke="${r ? "#FFF6D8" : col}" stroke-width="${r ? 4 : 5}" stroke-linecap="round"/>`;
+    }
+    return `<svg viewBox="0 0 360 360">${g}</svg>`;
+  }
+  for (let s = 0; s < TVS; s++) {
+    ["#FFD35C", "#8FA6FF", "#FF8FB4"].forEach((c, k) => {
+      const d = document.createElement("div"); d.innerHTML = burst(c); const el = d.firstChild; back.appendChild(el);
+      bursts.push({ el, s, x: s * 1920 + [760, 1130, 480][k], y: [80, 120, 60][k], at: k * 2.6 + s * .9, z: [1, .8, .7][k] });
+    });
+    for (let n = 0; n < 24; n++) mk(back, s, 8 + rnd() * 9, .5 + rnd() * .4);
+    for (let n = 0; n < 6; n++) mk(front, s, 6 + rnd() * 4, .55);
+  }
+  const now = () => window.NY_T !== undefined ? window.NY_T : (typeof clock === "function" ? clock() : Date.now()) / 1000;
+  function frame() {
+    requestAnimationFrame(frame);
+    if (!document.body.classList.contains("theme-newyear")) return;
+    const t = now() % 3600, only = (!LOUNGE && typeof ONLY === "number") ? ONLY : -1;
+    for (const f of bits) {
+      if (only >= 0 && f.s !== only) continue;
+      const y = -40 + ((t * f.spd + f.ph * 1120) % 1120), x = f.x + Math.sin(t * f.sf + f.ph * 6.28) * f.sw;
+      f.el.style.transform = `translate(${x}px,${y}px) rotate(${t * f.rs}deg) scaleX(${Math.cos(t * f.fl + f.ph * 6)})`;
+    }
+    for (const b of bursts) {
+      if (only >= 0 && b.s !== only) continue;
+      const u = ((t - b.at) % 9 + 9) % 9 / 1.9;
+      if (u >= 1) { b.el.style.opacity = 0; continue; }
+      const g = 1 - Math.pow(1 - u, 3);
+      b.el.style.opacity = u < .45 ? .9 : .9 * (1 - (u - .45) / .55);
+      b.el.style.transform = `translate(${b.x - 180}px,${b.y - 180 + u * u * 26}px) scale(${(.12 + .88 * g) * b.z})`;
+    }
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
 <script>
 // Holiday theme (data.json "theme": "holiday"): string lights along the top and gentle snowfall.
 // Snow positions come from the shared clock, so neighbouring Fire sticks draw the same frame.

@@ -80,7 +80,7 @@ Rules, in order:
    line through Jan 1, 2027 and remove it on the first run after that.
 Change nothing else (layout, titles, wording of untouched items).
 Report any type corrections in the summary (item: old → new). Keep the `theme` value exactly as it is
-(e.g. "green-wednesday" or ""); only the owner switches themes. Likewise keep `bezel` (the gap between TVs) as is,
+(e.g. "newyear", "holiday", "gta6", "green-wednesday" or ""); only the owner switches themes. Likewise keep `bezel` (the gap between TVs) as is,
 keep `promo` as is (e.g. "newyear-2026" = the New Year Deals takeover on the wall and slide in the lounge; it hides itself after Dec 31, 2026 7pm),
 and keep `splash` as is (e.g. "nocoast" = the NoCoast Rosin Gummies full-wall splash every ~5½ min; "" = off).
 
