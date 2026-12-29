@@ -1,6 +1,24 @@
 {
  "flower": [
   {
+   "n": "Apricot Chem",
+   "b": "Minny Grown",
+   "t": "Hybrid",
+   "thc": 22.6,
+   "fl": "Stone Fruit • Hazy Citrus • Sweet",
+   "ef": "Calming • Relaxed • Mellow",
+   "img": "img/placeholder.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "3.5g",
+     "p": 5600,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Cap Junky",
    "b": "Campfire Cannabis",
    "t": "Hybrid",
@@ -174,6 +192,24 @@
      "l": "3.5g",
      "p": 5500,
      "s": 4400
+    }
+   ]
+  },
+  {
+   "n": "Purple Starfruit",
+   "b": "Minny Grown",
+   "t": "Indica",
+   "thc": 21.4,
+   "fl": "Earthy • Mixed Berry • Sweet",
+   "ef": "Relaxed • Functional • Calm",
+   "img": "img/placeholder.jpg",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "3.5g",
+     "p": 5600,
+     "s": null
     }
    ]
   },
@@ -467,13 +503,13 @@
    ]
   },
   {
-   "n": "Grandaddy Purp",
-   "b": "Minny Grown",
+   "n": "Northern Lights",
+   "b": "Northpark",
    "t": "Indica",
-   "thc": 88.5,
-   "fl": "Grape • Berry • Sweet",
+   "thc": 74.911,
+   "fl": "Sweet • Earthy • Pine",
    "ef": "Relaxed • Sleepy • Happy",
-   "img": "img/vapes-minny-grown-grandaddy-purp-1g-cart-v2.jpg",
+   "img": "img/vapes-northern-lights-1g-cart.jpg",
    "chip": "1G CART",
    "badge": null,
    "sizes": [
@@ -486,12 +522,12 @@
   },
   {
    "n": "Northern Lights",
-   "b": "Northpark",
+   "b": "Minny Grown",
    "t": "Indica",
-   "thc": 74.911,
+   "thc": 85.2,
    "fl": "Sweet • Earthy • Pine",
    "ef": "Relaxed • Sleepy • Happy",
-   "img": "img/vapes-northern-lights-1g-cart.jpg",
+   "img": "img/vapes-minny-grown-northern-lights-1g-cart-v2.jpg",
    "chip": "1G CART",
    "badge": null,
    "sizes": [
@@ -564,24 +600,6 @@
    "fl": "Earthy • Sweet • Woody",
    "ef": "Uplifted • Relaxed • Happy",
    "img": "img/vapes-minny-grown-ak-47-1g-disposable-v2.jpg",
-   "chip": "1G DISPOSABLE",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "1g",
-     "p": 7499,
-     "s": null
-    }
-   ]
-  },
-  {
-   "n": "Blue Dream",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": 86.3,
-   "fl": "Blueberry • Sweet • Herbal",
-   "ef": "Uplifting • Relaxed • Happy",
-   "img": "img/vapes-minny-grown-blue-dream-1g-disposable-v2.jpg",
    "chip": "1G DISPOSABLE",
    "badge": null,
    "sizes": [
