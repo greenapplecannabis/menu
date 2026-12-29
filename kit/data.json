@@ -60,24 +60,6 @@
    ]
   },
   {
-   "n": "Froot by the Foot",
-   "b": "Mischief Premium",
-   "t": "Indica Dom. Hybrid",
-   "thc": 15.8,
-   "fl": "Candy • Fruit • Sour Citrus",
-   "ef": "Relaxed • Calm • Happy",
-   "img": "img/flower-froot-by-the-foot.jpg",
-   "chip": null,
-   "badge": "15% OFF",
-   "sizes": [
-    {
-     "l": "3.5g",
-     "p": 4900,
-     "s": 4165
-    }
-   ]
-  },
-  {
    "n": "Giraffe P",
    "b": "Float Cannabis",
    "t": "Indica Dom. Hybrid",
@@ -310,24 +292,6 @@
    "sizes": [
     {
      "l": "3-Pack 3g",
-     "p": 4000,
-     "s": 2400
-    }
-   ]
-  },
-  {
-   "n": "Fog Dog",
-   "b": "Northpark Cannabis Co.",
-   "t": "Indica",
-   "thc": 16.6,
-   "fl": "Earthy • Pine • Diesel",
-   "ef": "Relaxed • Calm • Sleepy",
-   "img": "img/prerolls-fog-dog-10-pack-minis.jpg",
-   "chip": "10-PACK MINIS",
-   "badge": "40% OFF",
-   "sizes": [
-    {
-     "l": "10-Pack 3.5g",
      "p": 4000,
      "s": 2400
     }
@@ -970,8 +934,8 @@
   "<b>$280 OUNCE</b> Guava · any four 7g bags",
   "<b>20% OFF</b> The Soap 7g · while it lasts",
   "<b>20% OFF</b> Purple Octane",
-  "<b>15% OFF</b> Gummibears · Froot by the Foot",
-  "<b>40% OFF</b> Fog Dog 3-pack & 10-pack mini prerolls",
+  "<b>15% OFF</b> Gummibears",
+  "<b>40% OFF</b> Fog Dog 3-pack prerolls",
   "<b>15% OFF</b> Float prepacked chillums",
   "<b>20% OFF</b> Lumi, Nothing But Canna & North hemp edibles",
   "<b>25% OFF</b> any 4+ THC drinks, mix & match",
