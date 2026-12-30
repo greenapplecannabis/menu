@@ -298,6 +298,24 @@
    ]
   },
   {
+   "n": "Cap Junky",
+   "b": "Float Cannabis",
+   "t": "Hybrid",
+   "thc": 26.4,
+   "fl": "Gas • Sour Fruit • Mint",
+   "ef": "Euphoric • Cerebral • Relaxed",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_a4573584-f633-4e65-bd33-0b0bf379a4ac_49d278c4-aa28-4a69-bf59-e787e151380f_original.png",
+   "chip": null,
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 1500,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Fog Dog",
    "b": "Northpark Cannabis Co.",
    "t": "Indica",
@@ -347,6 +365,42 @@
     {
      "l": "1g",
      "p": 1400,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Glitter Bomb",
+   "b": "Float Cannabis",
+   "t": "Indica Dom. Hybrid",
+   "thc": 26.9,
+   "fl": "Berry • Grape • Gas",
+   "ef": "Euphoric • Relaxed • Mellow",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_d1366686-b779-4dce-a7d8-d7efc3c5036a_4929f308-b5b2-4766-9d4a-0e068c4e01a7_original.png",
+   "chip": "2-PACK",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "2-Pack 2g",
+     "p": 2800,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Gorilla Zkittlez",
+   "b": "Float Cannabis",
+   "t": "Indica Dom. Hybrid",
+   "thc": 22.3,
+   "fl": "Fruity • Sweet • Earthy",
+   "ef": "Giggly • Hungry • Sleepy",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_bd11c5ec-7e29-4fa1-8b9a-3f478311d051_c4dcad7e-cc73-4978-ad05-9f3e4ecacb7a_original.png",
+   "chip": "5-PACK",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "5-Pack 2.5g",
+     "p": 4200,
      "s": null
     }
    ]
@@ -503,6 +557,24 @@
    ]
   },
   {
+   "n": "Blue Dream",
+   "b": "Northpark",
+   "t": "Hybrid",
+   "thc": 76.016,
+   "fl": "Blueberry • Sweet • Herbal",
+   "ef": "Uplifted • Creative • Relaxed",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_d1b840a2-5a2b-41de-a873-3f469d482b9e_f8bc7b69-d5eb-4197-b8a2-b7d40b945485_original.png",
+   "chip": "1G CART",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 6999,
+     "s": null
+    }
+   ]
+  },
+  {
    "n": "Northern Lights",
    "b": "Northpark",
    "t": "Indica",
@@ -582,6 +654,24 @@
    "fl": "Earthy • Sweet • Woody",
    "ef": "Uplifted • Relaxed • Happy",
    "img": "img/vapes-minny-grown-ak-47-1g-disposable-v2.jpg",
+   "chip": "1G DISPOSABLE",
+   "badge": null,
+   "sizes": [
+    {
+     "l": "1g",
+     "p": 7499,
+     "s": null
+    }
+   ]
+  },
+  {
+   "n": "Jealousy",
+   "b": "Northpark",
+   "t": "Hybrid",
+   "thc": 77.628,
+   "fl": "Sweet • Creamy • Earthy",
+   "ef": "Relaxed • Euphoric • Happy",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_729eda10-cf10-429a-8271-5b13e26a74c2_c0894c55-e27c-4277-a05f-c59b4171bb6d_original.png",
    "chip": "1G DISPOSABLE",
    "badge": null,
    "sizes": [
