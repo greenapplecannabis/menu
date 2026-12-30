@@ -61,6 +61,7 @@ Rules, in order:
    **Fixed-price deals** (e.g. "Turtle Taffy 3.5g - $33"): `s` = that price, badge "NOW $33". "Runtz & Fight Club 3.5g - $40" (through Dec 31, 2026):
    `s` = 4000 on the 3.5g size only, badge "$40 EIGHTHS". "Minny Grown Preroll 2-Packs - 2 for $38" (Dec 27-31, 2026) is a
    quantity deal: on those days only, badge "2 FOR $38" with `s` null, plus one ticker line.
+   "New Year's: 15% OFF Variety Packs & Mixers" (THC drinks, Dec 30-31, 2026 only): ticker line only, removed after Dec 31.
    "Guava Ounce - 4 x 7g for $280" is a quantity deal: while it is active and at least 4 Guava 7g are in stock, badge "$280 OUNCE" on Guava with
    `s` null, plus one ticker line; otherwise remove both.
 3. **New in-stock product** not on the menu → add it. Type (`t`) from Flowhub Strain Species (the `type`

@@ -93,16 +93,16 @@ html, body { height: 100%; margin: 0; background: #050607; color: var(--ink); fo
 .hol .hh { position: absolute; left: 80px; top: 74px; font-family: var(--display); font-weight: 900; font-size: 150px; line-height: 1; letter-spacing: -4px; text-transform: uppercase; color: #fff; text-shadow: 0 8px 0 rgba(0,0,0,.28); }
 .hol .hh em { font-style: normal; color: #FFD35C; }
 .hol .logo { position: absolute; right: 80px; top: 72px; height: 150px; }
-.hol .hp { position: absolute; left: 70px; right: 70px; top: 248px; height: 592px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.hol .hp { position: absolute; left: 50px; right: 50px; top: 248px; height: 592px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
 .hol .hc { background: linear-gradient(180deg, #2c3a86, #121a48); border: 5px solid #F2C14E; border-radius: 30px; text-align: center; font-family: var(--display); color: #fff; padding: 18px 12px; animation: hpop .7s cubic-bezier(.2,1.5,.4,1) both; }
-.hol .hc:nth-child(1) { animation-delay: .3s } .hol .hc:nth-child(2) { animation-delay: .55s } .hol .hc:nth-child(3) { animation-delay: .8s }
+.hol .hc:nth-child(1) { animation-delay: .3s } .hol .hc:nth-child(2) { animation-delay: .55s } .hol .hc:nth-child(3) { animation-delay: .8s } .hol .hc:nth-child(4) { animation-delay: 1.05s }
 @keyframes hpop { from { opacity: 0; transform: translateY(260px) scale(.8) } to { opacity: 1; transform: none } }
-.hol .pics { height: 276px; display: flex; justify-content: center; align-items: center; gap: 14px; }
-.hol .pics img { height: 270px; filter: drop-shadow(0 14px 14px rgba(0,0,0,.4)); }
-.hol .hn { font-weight: 800; font-size: 40px; line-height: 1; margin-top: 18px; white-space: nowrap; }
-.hol .hb { font-weight: 900; font-size: 104px; line-height: 1; letter-spacing: -3px; color: #FFD35C; margin-top: 18px; white-space: nowrap; animation: hbeat 1.8s ease-in-out 1.6s infinite; }
+.hol .pics { height: 276px; display: flex; justify-content: center; align-items: center; gap: 10px; }
+.hol .pics img { height: 240px; filter: drop-shadow(0 14px 14px rgba(0,0,0,.4)); }
+.hol .hn { font-weight: 800; font-size: 32px; letter-spacing: -.5px; line-height: 1; margin-top: 18px; white-space: nowrap; }
+.hol .hb { font-weight: 900; font-size: 88px; line-height: 1; letter-spacing: -3px; color: #FFD35C; margin-top: 18px; white-space: nowrap; animation: hbeat 1.8s ease-in-out 1.6s infinite; }
 @keyframes hbeat { 0%, 60%, 100% { transform: scale(1) } 25% { transform: scale(1.07) } }
-.hol .hs { font-weight: 800; font-size: 46px; line-height: 1; margin-top: 8px; white-space: nowrap; }
+.hol .hs { font-weight: 800; font-size: 40px; line-height: 1; margin-top: 8px; white-space: nowrap; }
 .hol .hf { position: absolute; left: 70px; right: 70px; top: 862px; height: 84px; display: flex; align-items: center; justify-content: center; gap: 40px; background: #F7F4EC; color: #0b1030; border-radius: 20px; font-family: var(--display); font-weight: 800; font-size: 44px; white-space: nowrap; }
 .hol .hf b { font-weight: 900; }
 
@@ -294,8 +294,10 @@ function slideHTML(s) {
       <div class="hc"><div class="pics"><img src="${P}nocoast-cherry-limeade.webp" alt=""><img src="${P}nocoast-peaches-and-cream.webp" alt=""></div>
         <div class="hn">NoCoast 100mg gummies</div><div class="hb">2 for $55</div><div class="hs">Regularly $33 each</div></div>
       <div class="hc"><div class="pics"><img src="${P}ny-preroll-bumper-og.webp" alt=""><img src="${P}ny-preroll-night-hawk.webp" alt=""></div>
-        <div class="hn">Minny Grown 2-packs</div><div class="hb">2 for $38</div><div class="hs">Regularly $23 each</div></div></div>
-      <div class="hf"><b>Dec 27–31</b><span>Open New Year’s Eve + Day 11am–7pm</span></div>`;
+        <div class="hn">Minny Grown 2-packs</div><div class="hb">2 for $38</div><div class="hs">Regularly $23 each</div></div>
+      <div class="hc"><div class="pics"><img src="${P}ny-drinks-uncle-arnies-variety.webp" alt="" style="height:185px"><img src="${P}ny-drinks-looner-spirit.webp" alt=""></div>
+        <div class="hn">Drink packs + mixers</div><div class="hb">15% off</div><div class="hs">Dec 30–31 only</div></div></div>
+      <div class="hf"><b>Through Dec 31</b><span>Open New Year’s Eve + Day 11am–7pm</span></div>`;
   }
   const m = s.badge.match(/^(\d+%)\s*OFF\s*(.*)$/i);
   const big = m ? `<em>${esc(m[1])}</em> OFF` : esc(s.badge);
