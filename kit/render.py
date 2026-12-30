@@ -12,14 +12,14 @@ for cat in ('flower', 'prerolls', 'vapes'):
             assert f in it, (cat, it.get('n'), f)
         assert it['sizes'], (cat, it['n'])
         img = os.path.join(os.path.dirname(os.path.abspath(out)), it['img'])
-        if not os.path.exists(img): print('WARNING missing image', it['img'])
+        if not it['img'].startswith('https://') and not os.path.exists(img): print('WARNING missing image', it['img'])
 d.setdefault('edibles', [])
 for it in d['edibles']:                       # lounge TV only; t/thc optional, dose e.g. "200mg · 10mg each"
     for f in ('n', 'b', 'img', 'sizes'):
         assert f in it, ('edibles', it.get('n'), f)
     assert it['sizes'], ('edibles', it['n'])
     img = os.path.join(os.path.dirname(os.path.abspath(out)), it['img'])
-    if not os.path.exists(img): print('WARNING missing image', it['img'])
+    if not it['img'].startswith('https://') and not os.path.exists(img): print('WARNING missing image', it['img'])
 assert isinstance(d['ticker'], list)
 lt = open(os.path.join(k, 'lounge.html'), encoding='utf-8').read()
 data = {c: d[c] for c in ('flower', 'prerolls', 'vapes')}

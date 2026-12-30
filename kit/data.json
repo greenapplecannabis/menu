@@ -7,7 +7,7 @@
    "thc": 22.6,
    "fl": "Stone Fruit • Hazy Citrus • Sweet",
    "ef": "Calming • Relaxed • Mellow",
-   "img": "img/placeholder.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_3530fedc-5eb0-4da2-b15f-88904e254ad6_3ded8b63-7ab5-4f4d-805a-436f0dacb5c5_original.png",
    "chip": null,
    "badge": null,
    "sizes": [
@@ -25,7 +25,7 @@
    "thc": 24.84,
    "fl": "Menthol • Gas • Pine",
    "ef": "Potent • Relaxed • Calm",
-   "img": "img/flower-runtz.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_b322f557-d803-45f9-ad44-56a7282ad642_d36326f5-f041-40a1-81ac-d1bb3849abb0_original.png",
    "chip": null,
    "badge": null,
    "sizes": [
@@ -48,7 +48,7 @@
    "thc": 24.16,
    "fl": "Pepper • Cheese • Citrus",
    "ef": "Uplifted • Relaxed • Calm",
-   "img": "img/flower-runtz.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_fc34feac-bcf0-4de7-b58d-82cd0829bd32_15703d41-2d2f-4df0-9e28-c6931a499b16_original.png",
    "chip": null,
    "badge": null,
    "sizes": [
@@ -66,7 +66,7 @@
    "thc": 19.665,
    "fl": "Citrus • Fruit • Diesel",
    "ef": "Uplifted • Creative • Focused",
-   "img": "img/flower-runtz.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_cf184d9f-3171-4cd4-8d34-ae50a950e718_b534b889-fc84-4cad-8ca6-e1999db43957_original.png",
    "chip": null,
    "badge": "$40 EIGHTHS",
    "sizes": [
@@ -107,7 +107,7 @@
    "thc": 18.8,
    "fl": "Tropical • Sweet • Creamy",
    "ef": "Talkative • Focused • Energetic",
-   "img": "img/flower-runtz.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_4e6979fd-e154-4d1f-bd65-f781769b1e2f_9e75557f-edcf-4064-8f70-57c70be39530_original.png",
    "chip": null,
    "badge": "$280 OUNCE",
    "sizes": [
@@ -166,7 +166,7 @@
    "thc": 27.32,
    "fl": "Lemon • Citrus • Nutty",
    "ef": "Energetic • Focused • Uplifted",
-   "img": "img/flower-runtz.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_d2451f80-7090-4349-a1fc-acf58be39e73_b55b902d-e869-4dfe-941b-e3f1c03adca3_original.png",
    "chip": null,
    "badge": null,
    "sizes": [
@@ -202,7 +202,7 @@
    "thc": 21.4,
    "fl": "Earthy • Mixed Berry • Sweet",
    "ef": "Relaxed • Functional • Calm",
-   "img": "img/placeholder.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_e7c8a1e7-3e21-4cce-ad25-17ff8b917910_5aa57f84-de07-4f99-9b81-906eb04a37e6_original.png",
    "chip": null,
    "badge": null,
    "sizes": [
@@ -268,7 +268,7 @@
    "thc": 19.23,
    "fl": "Earthy • Pine • Lavender",
    "ef": "Relaxed • Happy • Focused",
-   "img": "img/placeholder.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_d386e725-e308-42ac-b231-13bb4d8b9999_7a917b16-3ec8-436b-9b0d-99d27fc856ad_original.png",
    "chip": null,
    "badge": null,
    "sizes": [
@@ -394,7 +394,7 @@
    "thc": 23.72,
    "fl": "Berry • Grape • Sour Lemon",
    "ef": "Uplifted • Calm • Relaxed",
-   "img": "img/placeholder.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_ca172787-14db-454b-9ca1-6af00dad62ef_704e48ab-e749-40c8-8691-266754cf3bad_original.png",
    "chip": null,
    "badge": null,
    "sizes": [
@@ -430,7 +430,7 @@
    "thc": 15.83,
    "fl": "Grape • Diesel • Pepper",
    "ef": "Lifted • Euphoric • Relaxed",
-   "img": "img/placeholder.jpg",
+   "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_045594df-edbd-4795-bf58-6c325f43d288_5bf75c6b-d6aa-490b-b64b-806465ff7fc1_original.png",
    "chip": null,
    "badge": null,
    "sizes": [
