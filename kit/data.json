@@ -580,24 +580,6 @@
  ],
  "vapes": [
   {
-   "n": "AK-47",
-   "b": "Minny Grown",
-   "t": "Hybrid",
-   "thc": 85.2,
-   "fl": "Earthy • Sweet • Woody",
-   "ef": "Uplifted • Relaxed • Happy",
-   "img": "img/vapes-minny-grown-ak-47-1g-cart-v2.jpg",
-   "chip": "1G CART",
-   "badge": null,
-   "sizes": [
-    {
-     "l": "1g",
-     "p": 6999,
-     "s": null
-    }
-   ]
-  },
-  {
    "n": "Blue Dream",
    "b": "Northpark",
    "t": "Hybrid",
