@@ -68,12 +68,12 @@
    "ef": "Uplifted • Creative • Focused",
    "img": "https://storage.googleapis.com/maui-prod-hyper-media-images/product_images_cf184d9f-3171-4cd4-8d34-ae50a950e718_b534b889-fc84-4cad-8ca6-e1999db43957_original.png",
    "chip": null,
-   "badge": "$40 EIGHTHS",
+   "badge": null,
    "sizes": [
     {
      "l": "3.5g",
      "p": 5000,
-     "s": 4000
+     "s": null
     }
    ]
   },
@@ -263,7 +263,7 @@
    "ef": "Euphoric • Calm • Relaxed",
    "img": "img/flower-runtz.jpg",
    "chip": null,
-   "badge": "$40 EIGHTHS",
+   "badge": "NOW $40",
    "sizes": [
     {
      "l": "3.5g",
@@ -329,7 +329,7 @@
    "ef": "Uplifted • Happy • Clear",
    "img": "img/prerolls-bumper-og-2-pack.jpg",
    "chip": "2-PACK",
-   "badge": "2 FOR $38",
+   "badge": null,
    "sizes": [
     {
      "l": "2-Pack 1.5g",
@@ -383,7 +383,7 @@
    "ef": "Relaxed • Calm • Mellow",
    "img": "img/prerolls-franken-pine-2-pack.jpg",
    "chip": "2-PACK",
-   "badge": "2 FOR $38",
+   "badge": null,
    "sizes": [
     {
      "l": "2-Pack 1.5g",
@@ -509,7 +509,7 @@
    "ef": "Relaxed • Calm • Body Relief",
    "img": "img/prerolls-night-hawk-2-pack.jpg",
    "chip": "2-PACK",
-   "badge": "2 FOR $38",
+   "badge": null,
    "sizes": [
     {
      "l": "2-Pack 1.5g",
@@ -568,7 +568,7 @@
    "ef": "Energized • Lively • Uplifted",
    "img": "img/prerolls-zesty-parm-2-pack.jpg",
    "chip": "2-PACK",
-   "badge": "2 FOR $38",
+   "badge": null,
    "sizes": [
     {
      "l": "2-Pack 1.5g",
@@ -915,7 +915,7 @@
    "ef": "",
    "img": "img/edibles-nocoast-black-tea-lemonade.jpg",
    "chip": "ROSIN",
-   "badge": "2 FOR $55",
+   "badge": null,
    "sizes": [
     {
      "l": "10 ct",
@@ -934,7 +934,7 @@
    "ef": "",
    "img": "img/edibles-nocoast-cherry-limeade.jpg",
    "chip": "ROSIN",
-   "badge": "2 FOR $55",
+   "badge": null,
    "sizes": [
     {
      "l": "10 ct",
@@ -991,7 +991,7 @@
    "ef": "",
    "img": "img/edibles-nocoast-peaches-and-cream.jpg",
    "chip": "ROSIN",
-   "badge": "2 FOR $55",
+   "badge": null,
    "sizes": [
     {
      "l": "10 ct",
@@ -1010,7 +1010,7 @@
    "ef": "",
    "img": "img/edibles-nocoast-pineapple-mango.jpg",
    "chip": "ROSIN",
-   "badge": "2 FOR $55",
+   "badge": null,
    "sizes": [
     {
      "l": "10 ct",
@@ -1029,7 +1029,7 @@
    "ef": "",
    "img": "img/edibles-nocoast-spiced-cran-apple.jpg",
    "chip": "ROSIN · LIMITED",
-   "badge": "2 FOR $55",
+   "badge": null,
    "sizes": [
     {
      "l": "10 ct",
@@ -1040,10 +1040,7 @@
   }
  ],
  "ticker": [
-  "<b>$40 EIGHTHS</b> Runtz & Fight Club · through Dec 31",
-  "<b>2 FOR $55</b> NoCoast 100mg rosin gummies · through Dec 31",
-  "<b>2 FOR $38</b> Minny Grown preroll 2-packs · through Dec 31",
-  "<b>15% OFF</b> THC drink variety packs + mixers · Dec 30–31",
+  "<b>NOW $40</b> Runtz 3.5g · through Jan 27",
   "<b>OPEN</b> New Year's Eve & New Year's Day 11am–7pm",
   "<b>$280 OUNCE</b> Guava · any four 7g bags",
   "<b>$260 OUNCE</b> Purple Octane & Runtz · any four 7g bags",
